@@ -10,6 +10,39 @@
   },
   "episodes": [
     {
+      "id": "bb-s20-e84",
+      "title": "BBHin Day 83: Salman in No-Nonsense Mood!",
+      "season": 20,
+      "episode": 84,
+      "date": "28 Nov 2026",
+      "duration": "1h 1m",
+      "description": "Everyone is on the radar as Salman calls out the Gharwaales for their actions. A revelation about Scout and Gullu’s conversation sparks chaos, and Salman doesn’t let it slide!",
+      "thumbnail": "https://img10.hotstar.com/image/upload/f_auto,w_720,q_75/sources/r1/cms/prod/5819/1795878465819-h",
+      "qualities": {
+        "1080p": {
+          "label": "1080p FHD",
+          "size": "909.19 MB",
+          "HubCloud-stream": "uiewmiuuawjykh1",
+          "GDFlix-stream": "CgNys5vRGthLrgB"
+        },
+        "720p": {
+          "label": "720p HD",
+          "size": "397.53 MB",
+          "HubCloud-stream": "ziiivlx1vuiev10",
+          "GDFlix-stream": "ijSDeySycqS67yU"
+        },
+        "480p": {
+          "label": "480p SD",
+          "size": "186.07 MB",
+          "HubCloud-stream": "comikcbtbvwoyiw",
+          "GDFlix-stream": "YRJsIAgYt9NxLph"
+        }
+      },
+      "HubCloud-stream": "uiewmiuuawjykh1",
+      "GDFlix-stream": "CgNys5vRGthLrgB",
+      "hotstar_id": "1271702383"
+    },
+    {
       "id": "bb-s20-e83",
       "title": "BBHin Day 82: Level Up for Captaincy",
       "season": 20,
@@ -2749,5 +2782,5 @@
       "hotstar_id": "1271696661"
     }
   ],
-  "last_scraped_cycle": "2026-11-27"
+  "last_scraped_cycle": "2026-11-29"
 }
