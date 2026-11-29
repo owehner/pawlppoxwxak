@@ -10,6 +10,39 @@
   },
   "episodes": [
     {
+      "id": "bb-s20-e85",
+      "title": "Bigg Boss Season 20 Episode 85",
+      "season": 20,
+      "episode": 85,
+      "date": "29 Nov 2026",
+      "duration": "1h 30m",
+      "description": "Catch all the uncut drama, nominations, and weekend action of Bigg Boss Season 20 Episode 85.",
+      "thumbnail": "https://resizer-acm.eco.astro.com.my/tr:w-1920,q:75,f-webp/https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000381X990934.jpg",
+      "qualities": {
+        "1080p": {
+          "label": "1080p FHD",
+          "size": "909 MB",
+          "HubCloud-stream": "3i6jlfhxpa5au13",
+          "GDFlix-stream": "nDEVpZ18lJm9ol3"
+        },
+        "720p": {
+          "label": "720p HD",
+          "size": "398 MB",
+          "HubCloud-stream": "a77zxz1uhwhhafn",
+          "GDFlix-stream": "A7h2Z830wAxLXHO"
+        },
+        "480p": {
+          "label": "480p SD",
+          "size": "186 MB",
+          "HubCloud-stream": "8y1rrswg7ars0d0",
+          "GDFlix-stream": "kXjIJgWVq7PWRmy"
+        }
+      },
+      "HubCloud-stream": "3i6jlfhxpa5au13",
+      "GDFlix-stream": "nDEVpZ18lJm9ol3",
+      "hotstar_id": ""
+    },
+    {
       "id": "bb-s20-e84",
       "title": "BBHin Day 83: Salman in No-Nonsense Mood!",
       "season": 20,
@@ -22,24 +55,24 @@
         "1080p": {
           "label": "1080p FHD",
           "size": "909.19 MB",
-          "HubCloud-stream": "uiewmiuuawjykh1",
-          "GDFlix-stream": "CgNys5vRGthLrgB"
+          "HubCloud-stream": "x6er7rhsrsxlm6r",
+          "GDFlix-stream": "gGpqiYP08Ns3Xic"
         },
         "720p": {
           "label": "720p HD",
           "size": "397.53 MB",
-          "HubCloud-stream": "ziiivlx1vuiev10",
-          "GDFlix-stream": "ijSDeySycqS67yU"
+          "HubCloud-stream": "rrfdfbnkirqng4j",
+          "GDFlix-stream": "HtgHRzxfxcT3ora"
         },
         "480p": {
           "label": "480p SD",
           "size": "186.07 MB",
-          "HubCloud-stream": "comikcbtbvwoyiw",
-          "GDFlix-stream": "YRJsIAgYt9NxLph"
+          "HubCloud-stream": "rcwto1uq2z14k2q",
+          "GDFlix-stream": "8EOhVtZRHRY1Dwe"
         }
       },
-      "HubCloud-stream": "uiewmiuuawjykh1",
-      "GDFlix-stream": "CgNys5vRGthLrgB",
+      "HubCloud-stream": "x6er7rhsrsxlm6r",
+      "GDFlix-stream": "gGpqiYP08Ns3Xic",
       "hotstar_id": "1271702383"
     },
     {
@@ -2781,6 +2814,5 @@
       "GDFlix-stream": "XDbwhxWGkCO79Ff",
       "hotstar_id": "1271696661"
     }
-  ],
-  "last_scraped_cycle": "2026-11-29"
+  ]
 }
