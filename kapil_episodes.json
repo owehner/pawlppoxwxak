@@ -1,0 +1,335 @@
+{
+  "show": {
+    "id": "kapil",
+    "title": "The Great Indian Kapil Show",
+    "season": 5,
+    "year": "2024-2026",
+    "network": "Netflix",
+    "genre": "Comedy, Talk Show",
+    "host": "Kapil Sharma",
+    "backdrop": "https://cdn.kinocheck.com/i/w=1200/rdq9l3i1fv.jpg"
+  },
+  "episodes": [
+    {
+      "id": "kapil-s05-e10",
+      "title": "Folk & Sufi Vibes: Satinder Sartaaj & Jasmine Sandlas",
+      "season": 5,
+      "episode": 10,
+      "date": "23 Nov 2024",
+      "duration": "1h 10m",
+      "description": "Punjabi music royalty Satinder Sartaaj and Jasmine Sandlas ignite the stage with soulful Sufi poetry, electrifying folk rhythms, and non-stop laughter.",
+      "thumbnail": "https://cdn.kinocheck.com/i/w=1200/rdq9l3i1fv.jpg",
+      "qualities": {
+        "1080p": {
+          "label": "1080p FHD",
+          "size": "1.31 GB",
+          "HubCloud-stream": "dsptzlzlihrdicf",
+          "GDFlix-stream": "IpLDiJzY4xE5Jad"
+        },
+        "720p": {
+          "label": "720p HD",
+          "size": "580 MB",
+          "HubCloud-stream": "1epvpi0xen0xddd",
+          "GDFlix-stream": "lzdR17rIo8g3K28"
+        },
+        "480p": {
+          "label": "480p SD",
+          "size": "240 MB",
+          "HubCloud-stream": "54zl7f6ystwzl6e",
+          "GDFlix-stream": "8xM93wA0hchUkOB"
+        }
+      },
+      "HubCloud-stream": "dsptzlzlihrdicf",
+      "GDFlix-stream": "IpLDiJzY4xE5Jad"
+    },
+    {
+      "id": "kapil-s05-e09",
+      "title": "Cricket Legends: Sunil Gavaskar & Ravi Shastri",
+      "season": 5,
+      "episode": 9,
+      "date": "16 Nov 2024",
+      "duration": "1h 5m",
+      "description": "Two iconic voices and legends of Indian cricket, Sunil Gavaskar and Ravi Shastri, trade vintage tales, hilarious commentary anecdotes, and cricket wisdom.",
+      "thumbnail": "https://cdn.kinocheck.com/i/w=1200/rdq9l3i1fv.jpg",
+      "qualities": {
+        "1080p": {
+          "label": "1080p FHD",
+          "size": "1.31 GB",
+          "HubCloud-stream": "1g4onp9ghzk41ba",
+          "GDFlix-stream": "TzL3Rkj5iS0838m"
+        },
+        "720p": {
+          "label": "720p HD",
+          "size": "580 MB",
+          "HubCloud-stream": "1depnsjskekhjfq",
+          "GDFlix-stream": "zVOExbdzGmzOWmO"
+        },
+        "480p": {
+          "label": "480p SD",
+          "size": "240 MB",
+          "HubCloud-stream": "b88bdjldvqxolgs",
+          "GDFlix-stream": "PA4N28d9mtJ4FeJ"
+        }
+      },
+      "HubCloud-stream": "1g4onp9ghzk41ba",
+      "GDFlix-stream": "TzL3Rkj5iS0838m"
+    },
+    {
+      "id": "kapil-s05-e08",
+      "title": "Musical Melody Night: Shreya Ghoshal & Badshah",
+      "season": 5,
+      "episode": 8,
+      "date": "09 Nov 2024",
+      "duration": "1h 4m",
+      "description": "An electric fusion of soulful melodies and rap hits as singing sensation Shreya Ghoshal teams up with hip-hop superstar Badshah on Kapil's stage.",
+      "thumbnail": "https://cdn.kinocheck.com/i/w=1200/rdq9l3i1fv.jpg",
+      "qualities": {
+        "1080p": {
+          "label": "1080p FHD",
+          "size": "1.31 GB",
+          "HubCloud-stream": "u5ssvbutygbapjb",
+          "GDFlix-stream": "CPuhC0ju2NCZ8zo"
+        },
+        "720p": {
+          "label": "720p HD",
+          "size": "580 MB",
+          "HubCloud-stream": "xmpcycy8ppyp992",
+          "GDFlix-stream": "2qnMQIoUSQfab0w"
+        },
+        "480p": {
+          "label": "480p SD",
+          "size": "240 MB",
+          "HubCloud-stream": "6ndn1huv9ychv00",
+          "GDFlix-stream": "2CbtMSpYk1uHRb8"
+        }
+      },
+      "HubCloud-stream": "u5ssvbutygbapjb",
+      "GDFlix-stream": "CPuhC0ju2NCZ8zo"
+    },
+    {
+      "id": "kapil-s05-e07",
+      "title": "Bhool Bhulaiyaa 3 Extravaganza: Kartik Aaryan, Vidya Balan & Tripti Dimri",
+      "season": 5,
+      "episode": 7,
+      "date": "02 Nov 2024",
+      "duration": "1h 12m",
+      "description": "Rooh Baba meets OG Manjulika! Kartik Aaryan, Vidya Balan, Tripti Dimri, Rajpal Yadav, and director Anees Bazmee light up the stage with spooky fun.",
+      "thumbnail": "https://cdn.kinocheck.com/i/w=1200/rdq9l3i1fv.jpg",
+      "qualities": {
+        "1080p": {
+          "label": "1080p FHD",
+          "size": "1.31 GB",
+          "HubCloud-stream": "ncyejnowp8piccx",
+          "GDFlix-stream": "LnqLoinpwKXPWlK"
+        },
+        "720p": {
+          "label": "720p HD",
+          "size": "580 MB",
+          "HubCloud-stream": "y4tbrjhir919md7",
+          "GDFlix-stream": "pXz6buzEuxfsWgX"
+        },
+        "480p": {
+          "label": "480p SD",
+          "size": "240 MB",
+          "HubCloud-stream": "vcsbgsyfi0zbsy4",
+          "GDFlix-stream": "uUo9REZ2nv8eosi"
+        }
+      },
+      "HubCloud-stream": "ncyejnowp8piccx",
+      "GDFlix-stream": "LnqLoinpwKXPWlK"
+    },
+    {
+      "id": "kapil-s05-e06",
+      "title": "Do Patti Stars: Kriti Sanon, Kajol & Shaheer Sheikh",
+      "season": 5,
+      "episode": 6,
+      "date": "26 Oct 2024",
+      "duration": "1h 6m",
+      "description": "Kajol's contagious laughter pairs with Kriti Sanon's charm and Shaheer Sheikh's antics for an unforgettable mystery-filled comedy night.",
+      "thumbnail": "https://cdn.kinocheck.com/i/w=1200/rdq9l3i1fv.jpg",
+      "qualities": {
+        "1080p": {
+          "label": "1080p FHD",
+          "size": "1.31 GB",
+          "HubCloud-stream": "ouyc6oti1xwcxtx",
+          "GDFlix-stream": "DD3lM1NRLLT4fjM"
+        },
+        "720p": {
+          "label": "720p HD",
+          "size": "580 MB",
+          "HubCloud-stream": "jv7n0wajpvsna4y",
+          "GDFlix-stream": "A4UQ3vQTOCZp7Ht"
+        },
+        "480p": {
+          "label": "480p SD",
+          "size": "240 MB",
+          "HubCloud-stream": "p1uav2x5ruijjqb",
+          "GDFlix-stream": "Sbd0PFYBDVoGG2B"
+        }
+      },
+      "HubCloud-stream": "ouyc6oti1xwcxtx",
+      "GDFlix-stream": "DD3lM1NRLLT4fjM"
+    },
+    {
+      "id": "kapil-s05-e05",
+      "title": "Fabulous Lives vs Bollywood Wives Special",
+      "season": 5,
+      "episode": 5,
+      "date": "19 Oct 2024",
+      "duration": "1h 8m",
+      "description": "Karva Chauth glamour! The Bollywood Wives and Delhi Queens (Maheep, Neelam, Bhavana, Seema, Kalyani, Riddhima) create endless laughter and drama.",
+      "thumbnail": "https://cdn.kinocheck.com/i/w=1200/rdq9l3i1fv.jpg",
+      "qualities": {
+        "1080p": {
+          "label": "1080p FHD",
+          "size": "1.31 GB",
+          "HubCloud-stream": "ii1mptcnipn6iig",
+          "GDFlix-stream": "FceQrzXayPzQGyq"
+        },
+        "720p": {
+          "label": "720p HD",
+          "size": "580 MB",
+          "HubCloud-stream": "l8hyhsos9x9it8g",
+          "GDFlix-stream": "mNjREopPOnyc6Vf"
+        },
+        "480p": {
+          "label": "480p SD",
+          "size": "240 MB",
+          "HubCloud-stream": "n4tzuatj6yik4jy",
+          "GDFlix-stream": "sfelpNU4hNEgPC2"
+        }
+      },
+      "HubCloud-stream": "ii1mptcnipn6iig",
+      "GDFlix-stream": "FceQrzXayPzQGyq"
+    },
+    {
+      "id": "kapil-s05-e04",
+      "title": "Bebo's Unfiltered Glamour: Kareena Kapoor Khan",
+      "season": 5,
+      "episode": 4,
+      "date": "12 Oct 2024",
+      "duration": "58m",
+      "description": "The queen of Bollywood, Kareena Kapoor Khan, graces the show with witty comebacks, iconic dialogues, and playful revelations with Kapil and the crew.",
+      "thumbnail": "https://cdn.kinocheck.com/i/w=1200/rdq9l3i1fv.jpg",
+      "qualities": {
+        "1080p": {
+          "label": "1080p FHD",
+          "size": "1.31 GB",
+          "HubCloud-stream": "jmmubjmo1o8dkub",
+          "GDFlix-stream": "PLugRCa2eHKAWT4"
+        },
+        "720p": {
+          "label": "720p HD",
+          "size": "580 MB",
+          "HubCloud-stream": "nfhfff8tw5yszkd",
+          "GDFlix-stream": "JCRAZpssRiQtPkP"
+        },
+        "480p": {
+          "label": "480p SD",
+          "size": "240 MB",
+          "HubCloud-stream": "ggmam3dih3hggv2",
+          "GDFlix-stream": "VhBOWLpqrz0itQZ"
+        }
+      },
+      "HubCloud-stream": "jmmubjmo1o8dkub",
+      "GDFlix-stream": "PLugRCa2eHKAWT4"
+    },
+    {
+      "id": "kapil-s05-e03",
+      "title": "T20 World Champions: Rohit Sharma, Surya, Axar, Arshdeep & Dube",
+      "season": 5,
+      "episode": 3,
+      "date": "05 Oct 2024",
+      "duration": "1h 14m",
+      "description": "The heroes of Indian cricket take the stage! Rohit Sharma leads the World Cup squad in sharing dressing room secrets, celebration stories, and cricket masti.",
+      "thumbnail": "https://cdn.kinocheck.com/i/w=1200/rdq9l3i1fv.jpg",
+      "qualities": {
+        "1080p": {
+          "label": "1080p FHD",
+          "size": "1.31 GB",
+          "HubCloud-stream": "jj1j1vj1jjbvvby",
+          "GDFlix-stream": "BVjF6KmfLDtn7QJ"
+        },
+        "720p": {
+          "label": "720p HD",
+          "size": "580 MB",
+          "HubCloud-stream": "fpagsssie9aecah",
+          "GDFlix-stream": "7krsMP3D47Sfxe8"
+        },
+        "480p": {
+          "label": "480p SD",
+          "size": "240 MB",
+          "HubCloud-stream": "v23yvr0e0rpr0b8",
+          "GDFlix-stream": "9F9HJSnCajTIyK6"
+        }
+      },
+      "HubCloud-stream": "jj1j1vj1jjbvvby",
+      "GDFlix-stream": "BVjF6KmfLDtn7QJ"
+    },
+    {
+      "id": "kapil-s05-e02",
+      "title": "Devara Magic: Jr. NTR, Janhvi Kapoor & Saif Ali Khan",
+      "season": 5,
+      "episode": 2,
+      "date": "28 Sep 2024",
+      "duration": "1h 2m",
+      "description": "High-octane entertainment as pan-India superstar Jr. NTR joins Janhvi Kapoor and Saif Ali Khan for an evening of dance, fun roasts, and unmissable comedy.",
+      "thumbnail": "https://cdn.kinocheck.com/i/w=1200/rdq9l3i1fv.jpg",
+      "qualities": {
+        "1080p": {
+          "label": "1080p FHD",
+          "size": "1.31 GB",
+          "HubCloud-stream": null,
+          "GDFlix-stream": null
+        },
+        "720p": {
+          "label": "720p HD",
+          "size": "580 MB",
+          "HubCloud-stream": null,
+          "GDFlix-stream": null
+        },
+        "480p": {
+          "label": "480p SD",
+          "size": "240 MB",
+          "HubCloud-stream": null,
+          "GDFlix-stream": null
+        }
+      },
+      "HubCloud-stream": null,
+      "GDFlix-stream": null
+    },
+    {
+      "id": "kapil-s05-e01",
+      "title": "Jigra Team: Alia Bhatt, Vedang Raina & Karan Johar",
+      "season": 5,
+      "episode": 1,
+      "date": "21 Sep 2024",
+      "duration": "1h 5m",
+      "description": "Alia Bhatt and Vedang Raina bring the house down with Karan Johar as they share hilarious behind-the-scenes secrets, sisterly banter, and laugh-out-loud moments.",
+      "thumbnail": "https://cdn.kinocheck.com/i/w=1200/rdq9l3i1fv.jpg",
+      "qualities": {
+        "1080p": {
+          "label": "1080p FHD",
+          "size": "1.31 GB",
+          "HubCloud-stream": null,
+          "GDFlix-stream": null
+        },
+        "720p": {
+          "label": "720p HD",
+          "size": "580 MB",
+          "HubCloud-stream": null,
+          "GDFlix-stream": null
+        },
+        "480p": {
+          "label": "480p SD",
+          "size": "240 MB",
+          "HubCloud-stream": null,
+          "GDFlix-stream": null
+        }
+      },
+      "HubCloud-stream": null,
+      "GDFlix-stream": null
+    }
+  ],
+  "last_scraped_cycle": "2026-11-29"
+}

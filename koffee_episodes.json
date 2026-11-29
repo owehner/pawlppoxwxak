@@ -1,0 +1,239 @@
+{
+  "show": {
+    "id": "koffee",
+    "title": "Koffee with Karan",
+    "season": 9,
+    "year": "2023-2026",
+    "network": "JioHotstar",
+    "genre": "Talk Show, Celebrity, Entertainment",
+    "host": "Karan Johar",
+    "backdrop": "https://image.tmdb.org/t/p/original/xyaDqO917xzA0iQwtdMPHC5oJVV.jpg"
+  },
+  "episodes": [
+    {
+      "id": "koffee-s09-e07",
+      "title": "Dashing & Dynamic: Vicky Kaushal & Kiara Advani",
+      "season": 9,
+      "episode": 7,
+      "date": "07 Dec 2023",
+      "duration": "54m",
+      "description": "Vicky Kaushal and Kiara Advani bring high energy, Punjabi tadka, marriage secrets with Katrina and Sidharth, and an unforgettable rapid-fire showdown.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/xyaDqO917xzA0iQwtdMPHC5oJVV.jpg",
+      "qualities": {
+        "1080p": {
+          "label": "1080p FHD",
+          "size": "1.2 GB",
+          "HubCloud-stream": "pypkzznsksis8z1",
+          "GDFlix-stream": "vHuHxCeN0GS4fTR"
+        },
+        "720p": {
+          "label": "720p HD",
+          "size": "550 MB",
+          "HubCloud-stream": "dpbudbdysp2gedb",
+          "GDFlix-stream": "0fxnBJfG52jIqDR"
+        },
+        "480p": {
+          "label": "480p SD",
+          "size": "220 MB",
+          "HubCloud-stream": "ijcicea8yvxttyk",
+          "GDFlix-stream": "WX4nyxeuJuRS1uj"
+        }
+      },
+      "HubCloud-stream": "pypkzznsksis8z1",
+      "GDFlix-stream": "vHuHxCeN0GS4fTR"
+    },
+    {
+      "id": "koffee-s09-e06",
+      "title": "KKHH Nostalgia: Rani Mukerji & Kajol",
+      "season": 9,
+      "episode": 6,
+      "date": "30 Nov 2023",
+      "duration": "54m",
+      "description": "The iconic Kuch Kuch Hota Hai queens Rani Mukerji and Kajol set the couch on fire with 25 years of friendship, industry anecdotes, and unfiltered opinions.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/xyaDqO917xzA0iQwtdMPHC5oJVV.jpg",
+      "qualities": {
+        "1080p": {
+          "label": "1080p FHD",
+          "size": "1.2 GB",
+          "HubCloud-stream": "3r81q5ikd9cadic",
+          "GDFlix-stream": "4SF4zipSwB8MUL0"
+        },
+        "720p": {
+          "label": "720p HD",
+          "size": "550 MB",
+          "HubCloud-stream": "dd2yzvr33u2ddpd",
+          "GDFlix-stream": "IAx0PBf9OJAfbrG"
+        },
+        "480p": {
+          "label": "480p SD",
+          "size": "220 MB",
+          "HubCloud-stream": "uvdotewqctgfvec",
+          "GDFlix-stream": "VhJEUdW9YOnjC6U"
+        }
+      },
+      "HubCloud-stream": "3r81q5ikd9cadic",
+      "GDFlix-stream": "4SF4zipSwB8MUL0"
+    },
+    {
+      "id": "koffee-s09-e05",
+      "title": "Student of the Year Reunion: Varun Dhawan & Sidharth Malhotra",
+      "season": 9,
+      "episode": 5,
+      "date": "23 Nov 2023",
+      "duration": "52m",
+      "description": "Karan Johar reunites with his students! Varun Dhawan and Sidharth Malhotra discuss their decade-long journey, marriages, competitive bromance, and career goals.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/xyaDqO917xzA0iQwtdMPHC5oJVV.jpg",
+      "qualities": {
+        "1080p": {
+          "label": "1080p FHD",
+          "size": "1.2 GB",
+          "HubCloud-stream": "ikbzlkiz8uuumiq",
+          "GDFlix-stream": "1WMR4BMwOo7eHy4"
+        },
+        "720p": {
+          "label": "720p HD",
+          "size": "550 MB",
+          "HubCloud-stream": "z2dzgjb04e0enpi",
+          "GDFlix-stream": "TbFqrfWbs1r2Io9"
+        },
+        "480p": {
+          "label": "480p SD",
+          "size": "220 MB",
+          "HubCloud-stream": "ujlamwmwhfemwu2",
+          "GDFlix-stream": "lJo5DmO6u41rAxW"
+        }
+      },
+      "HubCloud-stream": "ikbzlkiz8uuumiq",
+      "GDFlix-stream": "1WMR4BMwOo7eHy4"
+    },
+    {
+      "id": "koffee-s09-e04",
+      "title": "The Kapoor Sisters: Kareena Kapoor Khan & Alia Bhatt",
+      "season": 9,
+      "episode": 4,
+      "date": "16 Nov 2023",
+      "duration": "55m",
+      "description": "Bollywood royalty unites! Sister-in-laws Kareena Kapoor Khan and Alia Bhatt grace the couch for an electric session of style, cinema, motherhood, and cheeky gossip.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/xyaDqO917xzA0iQwtdMPHC5oJVV.jpg",
+      "qualities": {
+        "1080p": {
+          "label": "1080p FHD",
+          "size": "1.2 GB",
+          "HubCloud-stream": "222jfuj77xf2nyf",
+          "GDFlix-stream": null
+        },
+        "720p": {
+          "label": "720p HD",
+          "size": "550 MB",
+          "HubCloud-stream": "1kpjxknnib6w3di",
+          "GDFlix-stream": null
+        },
+        "480p": {
+          "label": "480p SD",
+          "size": "220 MB",
+          "HubCloud-stream": "cexeni6bpk2tc36",
+          "GDFlix-stream": null
+        }
+      },
+      "HubCloud-stream": "222jfuj77xf2nyf",
+      "GDFlix-stream": null
+    },
+    {
+      "id": "koffee-s09-e03",
+      "title": "Gen-Z Fire: Sara Ali Khan & Ananya Panday",
+      "season": 9,
+      "episode": 3,
+      "date": "09 Nov 2023",
+      "duration": "53m",
+      "description": "Sara Ali Khan and Ananya Panday bring playful banter, hilarious relationship gossip, dating dilemmas, and witty rapid-fire comebacks on the couch.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/xyaDqO917xzA0iQwtdMPHC5oJVV.jpg",
+      "qualities": {
+        "1080p": {
+          "label": "1080p FHD",
+          "size": "1.2 GB",
+          "HubCloud-stream": "9li79ii7tmhodem",
+          "GDFlix-stream": "WWBSB5n4gXoIWuR"
+        },
+        "720p": {
+          "label": "720p HD",
+          "size": "550 MB",
+          "HubCloud-stream": "r3xhwcqq1tsl6xp",
+          "GDFlix-stream": "ZRXdkHkTLDsiiFh"
+        },
+        "480p": {
+          "label": "480p SD",
+          "size": "220 MB",
+          "HubCloud-stream": "66se2yo1nikeeid",
+          "GDFlix-stream": "baufmUq5Y4A79BT"
+        }
+      },
+      "HubCloud-stream": "9li79ii7tmhodem",
+      "GDFlix-stream": "WWBSB5n4gXoIWuR"
+    },
+    {
+      "id": "koffee-s09-e02",
+      "title": "The Deol Brothers: Sunny Deol & Bobby Deol",
+      "season": 9,
+      "episode": 2,
+      "date": "02 Nov 2023",
+      "duration": "51m",
+      "description": "Sunny and Bobby Deol celebrate their historic career comebacks with Gadar 2 and Animal, sharing emotional family stories, 90s memories, and brotherly affection.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/xyaDqO917xzA0iQwtdMPHC5oJVV.jpg",
+      "qualities": {
+        "1080p": {
+          "label": "1080p FHD",
+          "size": "1.2 GB",
+          "HubCloud-stream": null,
+          "GDFlix-stream": null
+        },
+        "720p": {
+          "label": "720p HD",
+          "size": "550 MB",
+          "HubCloud-stream": null,
+          "GDFlix-stream": null
+        },
+        "480p": {
+          "label": "480p SD",
+          "size": "220 MB",
+          "HubCloud-stream": null,
+          "GDFlix-stream": null
+        }
+      },
+      "HubCloud-stream": null,
+      "GDFlix-stream": null
+    },
+    {
+      "id": "koffee-s09-e01",
+      "title": "Power Couple: Deepika Padukone & Ranveer Singh",
+      "season": 9,
+      "episode": 1,
+      "date": "26 Oct 2023",
+      "duration": "57m",
+      "description": "Deepika Padukone and Ranveer Singh kick off the season with sizzling revelations, royal wedding memories, proposals, and heartwarming candid confessions.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/xyaDqO917xzA0iQwtdMPHC5oJVV.jpg",
+      "qualities": {
+        "1080p": {
+          "label": "1080p FHD",
+          "size": "1.2 GB",
+          "HubCloud-stream": null,
+          "GDFlix-stream": null
+        },
+        "720p": {
+          "label": "720p HD",
+          "size": "550 MB",
+          "HubCloud-stream": null,
+          "GDFlix-stream": null
+        },
+        "480p": {
+          "label": "480p SD",
+          "size": "220 MB",
+          "HubCloud-stream": null,
+          "GDFlix-stream": null
+        }
+      },
+      "HubCloud-stream": null,
+      "GDFlix-stream": null
+    }
+  ],
+  "last_scraped_cycle": "2026-11-29"
+}
