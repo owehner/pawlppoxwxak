@@ -35,56 +35,56 @@ KOFFEE_EPISODE_METADATA = {
     1: {
         "title": "The Megastar Returns: Salman Khan",
         "description": "Superstar Salman Khan returns to the Koffee couch after a decade to kick off Season 9, sharing candid reflections on his life, stardom, and legacy, with a special appearance by Karisma Kapoor.",
-        "thumbnail": "https://image.tmdb.org/t/p/original/xyaDqO917xzA0iQwtdMPHC5oJVV.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/t1DTnO8NBSkFQyYBY1IEUdwOnpK.jpg",
         "date": "14 Oct 2026",
         "duration": "58m"
     },
     2: {
         "title": "Dating Confessions: Vijay Deverakonda & Rashmika Mandanna",
         "description": "Vijay Deverakonda and Rashmika Mandanna grace the couch together for the first time, spilling sweet romance secrets, career banter, and witty Rapid Fire answers.",
-        "thumbnail": "https://image.tmdb.org/t/p/original/xyaDqO917xzA0iQwtdMPHC5oJVV.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/umckJe6P7wEa6N4ZkuGSvjhg0la.jpg",
         "date": "21 Oct 2026",
         "duration": "53m"
     },
     3: {
         "title": "Bawaal Buddies: Varun Dhawan & Janhvi Kapoor",
         "description": "Varun Dhawan and Janhvi Kapoor bring infectious energy, hilariously chaotic stories, and competitive banter, joined by special guest Arjun Kapoor.",
-        "thumbnail": "https://image.tmdb.org/t/p/original/xyaDqO917xzA0iQwtdMPHC5oJVV.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/u3q42h6zVvT1pz26x8BDzSRXXpl.jpg",
         "date": "28 Oct 2026",
         "duration": "55m"
     },
     4: {
         "title": "The Royal Couple: Saif Ali Khan & Kareena Kapoor Khan",
         "description": "Bollywood's regal couple Saif Ali Khan and Kareena Kapoor Khan grace the couch with effortless charm, sharp wit, family stories, and royal confessions.",
-        "thumbnail": "https://image.tmdb.org/t/p/original/xyaDqO917xzA0iQwtdMPHC5oJVV.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rKEarmfnANAtjCV6W72qtrnuqgI.jpg",
         "date": "04 Nov 2026",
         "duration": "54m"
     },
     5: {
         "title": "Mr & Mrs Malhotra: Sidharth Malhotra & Kiara Advani",
         "description": "Sidharth Malhotra and Kiara Advani make their dazzling debut as a married couple on the couch, talking about romance, marriage, and heartwarming personal moments.",
-        "thumbnail": "https://image.tmdb.org/t/p/original/xyaDqO917xzA0iQwtdMPHC5oJVV.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6o9iW7OP4ThUT7LjYyM4a31uWBr.jpg",
         "date": "11 Nov 2026",
         "duration": "52m"
     },
     6: {
         "title": "The Ananya Squad: Ananya Panday & Ananya Birla",
         "description": "Ananya Panday and Ananya Birla light up the couch with music, unfiltered Gen-Z gossip, and hilarious friendship moments, with a special appearance by Shanaya Kapoor.",
-        "thumbnail": "https://image.tmdb.org/t/p/original/xyaDqO917xzA0iQwtdMPHC5oJVV.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lPyY1TZrXa7fdcqi0JJoODv2uxX.jpg",
         "date": "18 Nov 2026",
         "duration": "50m"
     },
     7: {
         "title": "Desi Swag: Akshay Kumar & Ravi Kishan",
         "description": "Khiladi Akshay Kumar teams up with 'Bihar Ka Brad Pitt' Ravi Kishan for non-stop laughter, 4 AM fitness routines, desi swag, and a legendary hookstep dance-off.",
-        "thumbnail": "https://image.tmdb.org/t/p/original/xyaDqO917xzA0iQwtdMPHC5oJVV.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rFNRFml7gT411qjmCskw6BVOkOI.jpg",
         "date": "25 Nov 2026",
         "duration": "56m"
     },
     8: {
         "title": "Next-Gen Stars: Lakshya, Sharvari & Vedang Raina",
         "description": "Young Bollywood powerhouses Lakshya, Sharvari, and Vedang Raina bring youthful energy, academic flexes, and unfiltered debutant stories to the couch.",
-        "thumbnail": "https://image.tmdb.org/t/p/original/xyaDqO917xzA0iQwtdMPHC5oJVV.jpg",
+        "thumbnail": "https://image.tmdb.org/t/p/original/ixcV23O00ydw6wfCNx1dwYmTRQ3.jpg",
         "date": "02 Dec 2026",
         "duration": "Upcoming"
     }
@@ -204,7 +204,8 @@ def run_pipeline():
             "network": "JioHotstar",
             "genre": "Talk Show, Celebrity, Entertainment",
             "host": "Karan Johar",
-            "backdrop": "https://image.tmdb.org/t/p/original/xyaDqO917xzA0iQwtdMPHC5oJVV.jpg"
+            "backdrop": "https://image.tmdb.org/t/p/original/qfOxUHGlElgn74ODNoMYfTPR1A.jpg",
+            "poster": "https://image.tmdb.org/t/p/original/ixcV23O00ydw6wfCNx1dwYmTRQ3.jpg"
         },
         "episodes": episodes_list,
         "last_scraped_cycle": datetime.now().strftime("%Y-%m-%d")
