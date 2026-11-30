@@ -30,56 +30,63 @@ HEADERS = {
     "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
 }
 
-# Rich guest & episode metadata
+# Rich guest & episode metadata for Season 9 (2026)
 KOFFEE_EPISODE_METADATA = {
     1: {
-        "title": "Power Couple: Deepika Padukone & Ranveer Singh",
-        "description": "Deepika Padukone and Ranveer Singh kick off the season with sizzling revelations, royal wedding memories, proposals, and heartwarming candid confessions.",
+        "title": "The Megastar Returns: Salman Khan",
+        "description": "Superstar Salman Khan returns to the Koffee couch after a decade to kick off Season 9, sharing candid reflections on his life, stardom, and legacy, with a special appearance by Karisma Kapoor.",
         "thumbnail": "https://image.tmdb.org/t/p/original/xyaDqO917xzA0iQwtdMPHC5oJVV.jpg",
-        "date": "26 Oct 2023",
-        "duration": "57m"
+        "date": "14 Oct 2026",
+        "duration": "58m"
     },
     2: {
-        "title": "The Deol Brothers: Sunny Deol & Bobby Deol",
-        "description": "Sunny and Bobby Deol celebrate their historic career comebacks with Gadar 2 and Animal, sharing emotional family stories, 90s memories, and brotherly affection.",
+        "title": "Dating Confessions: Vijay Deverakonda & Rashmika Mandanna",
+        "description": "Vijay Deverakonda and Rashmika Mandanna grace the couch together for the first time, spilling sweet romance secrets, career banter, and witty Rapid Fire answers.",
         "thumbnail": "https://image.tmdb.org/t/p/original/xyaDqO917xzA0iQwtdMPHC5oJVV.jpg",
-        "date": "02 Nov 2023",
-        "duration": "51m"
-    },
-    3: {
-        "title": "Gen-Z Fire: Sara Ali Khan & Ananya Panday",
-        "description": "Sara Ali Khan and Ananya Panday bring playful banter, hilarious relationship gossip, dating dilemmas, and witty rapid-fire comebacks on the couch.",
-        "thumbnail": "https://image.tmdb.org/t/p/original/xyaDqO917xzA0iQwtdMPHC5oJVV.jpg",
-        "date": "09 Nov 2023",
+        "date": "21 Oct 2026",
         "duration": "53m"
     },
-    4: {
-        "title": "The Kapoor Sisters: Kareena Kapoor Khan & Alia Bhatt",
-        "description": "Bollywood royalty unites! Sister-in-laws Kareena Kapoor Khan and Alia Bhatt grace the couch for an electric session of style, cinema, motherhood, and cheeky gossip.",
+    3: {
+        "title": "Bawaal Buddies: Varun Dhawan & Janhvi Kapoor",
+        "description": "Varun Dhawan and Janhvi Kapoor bring infectious energy, hilariously chaotic stories, and competitive banter, joined by special guest Arjun Kapoor.",
         "thumbnail": "https://image.tmdb.org/t/p/original/xyaDqO917xzA0iQwtdMPHC5oJVV.jpg",
-        "date": "16 Nov 2023",
+        "date": "28 Oct 2026",
         "duration": "55m"
     },
-    5: {
-        "title": "Student of the Year Reunion: Varun Dhawan & Sidharth Malhotra",
-        "description": "Karan Johar reunites with his students! Varun Dhawan and Sidharth Malhotra discuss their decade-long journey, marriages, competitive bromance, and career goals.",
+    4: {
+        "title": "The Royal Couple: Saif Ali Khan & Kareena Kapoor Khan",
+        "description": "Bollywood's regal couple Saif Ali Khan and Kareena Kapoor Khan grace the couch with effortless charm, sharp wit, family stories, and royal confessions.",
         "thumbnail": "https://image.tmdb.org/t/p/original/xyaDqO917xzA0iQwtdMPHC5oJVV.jpg",
-        "date": "23 Nov 2023",
+        "date": "04 Nov 2026",
+        "duration": "54m"
+    },
+    5: {
+        "title": "Mr & Mrs Malhotra: Sidharth Malhotra & Kiara Advani",
+        "description": "Sidharth Malhotra and Kiara Advani make their dazzling debut as a married couple on the couch, talking about romance, marriage, and heartwarming personal moments.",
+        "thumbnail": "https://image.tmdb.org/t/p/original/xyaDqO917xzA0iQwtdMPHC5oJVV.jpg",
+        "date": "11 Nov 2026",
         "duration": "52m"
     },
     6: {
-        "title": "KKHH Nostalgia: Rani Mukerji & Kajol",
-        "description": "The iconic Kuch Kuch Hota Hai queens Rani Mukerji and Kajol set the couch on fire with 25 years of friendship, industry anecdotes, and unfiltered opinions.",
+        "title": "The Ananya Squad: Ananya Panday & Ananya Birla",
+        "description": "Ananya Panday and Ananya Birla light up the couch with music, unfiltered Gen-Z gossip, and hilarious friendship moments, with a special appearance by Shanaya Kapoor.",
         "thumbnail": "https://image.tmdb.org/t/p/original/xyaDqO917xzA0iQwtdMPHC5oJVV.jpg",
-        "date": "30 Nov 2023",
-        "duration": "54m"
+        "date": "18 Nov 2026",
+        "duration": "50m"
     },
     7: {
-        "title": "Dashing & Dynamic: Vicky Kaushal & Kiara Advani",
-        "description": "Vicky Kaushal and Kiara Advani bring high energy, Punjabi tadka, marriage secrets with Katrina and Sidharth, and an unforgettable rapid-fire showdown.",
+        "title": "Desi Swag: Akshay Kumar & Ravi Kishan",
+        "description": "Khiladi Akshay Kumar teams up with 'Bihar Ka Brad Pitt' Ravi Kishan for non-stop laughter, 4 AM fitness routines, desi swag, and a legendary hookstep dance-off.",
         "thumbnail": "https://image.tmdb.org/t/p/original/xyaDqO917xzA0iQwtdMPHC5oJVV.jpg",
-        "date": "07 Dec 2023",
-        "duration": "54m"
+        "date": "25 Nov 2026",
+        "duration": "56m"
+    },
+    8: {
+        "title": "Next-Gen Stars: Lakshya, Sharvari & Vedang Raina",
+        "description": "Young Bollywood powerhouses Lakshya, Sharvari, and Vedang Raina bring youthful energy, academic flexes, and unfiltered debutant stories to the couch.",
+        "thumbnail": "https://image.tmdb.org/t/p/original/xyaDqO917xzA0iQwtdMPHC5oJVV.jpg",
+        "date": "02 Dec 2026",
+        "duration": "Upcoming"
     }
 }
 
