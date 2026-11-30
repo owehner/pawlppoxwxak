@@ -30,77 +30,77 @@ HEADERS = {
     "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
 }
 
-# Rich guest & episode metadata
+# Rich guest & episode metadata for Season 5 (2026)
 KAPIL_EPISODE_METADATA = {
     1: {
-        "title": "Jigra Team: Alia Bhatt, Vedang Raina & Karan Johar",
-        "description": "Alia Bhatt and Vedang Raina bring the house down with Karan Johar as they share hilarious behind-the-scenes secrets, sisterly banter, and laugh-out-loud moments.",
-        "thumbnail": "https://cdn.kinocheck.com/i/w=1200/rdq9l3i1fv.jpg",
-        "date": "21 Sep 2024",
-        "duration": "1h 5m"
-    },
-    2: {
-        "title": "Devara Magic: Jr. NTR, Janhvi Kapoor & Saif Ali Khan",
-        "description": "High-octane entertainment as pan-India superstar Jr. NTR joins Janhvi Kapoor and Saif Ali Khan for an evening of dance, fun roasts, and unmissable comedy.",
-        "thumbnail": "https://cdn.kinocheck.com/i/w=1200/rdq9l3i1fv.jpg",
-        "date": "28 Sep 2024",
-        "duration": "1h 2m"
-    },
-    3: {
-        "title": "T20 World Champions: Rohit Sharma, Surya, Axar, Arshdeep & Dube",
-        "description": "The heroes of Indian cricket take the stage! Rohit Sharma leads the World Cup squad in sharing dressing room secrets, celebration stories, and cricket masti.",
-        "thumbnail": "https://cdn.kinocheck.com/i/w=1200/rdq9l3i1fv.jpg",
-        "date": "05 Oct 2024",
-        "duration": "1h 14m"
-    },
-    4: {
-        "title": "Bebo's Unfiltered Glamour: Kareena Kapoor Khan",
-        "description": "The queen of Bollywood, Kareena Kapoor Khan, graces the show with witty comebacks, iconic dialogues, and playful revelations with Kapil and the crew.",
-        "thumbnail": "https://cdn.kinocheck.com/i/w=1200/rdq9l3i1fv.jpg",
-        "date": "12 Oct 2024",
-        "duration": "58m"
-    },
-    5: {
-        "title": "Fabulous Lives vs Bollywood Wives Special",
-        "description": "Karva Chauth glamour! The Bollywood Wives and Delhi Queens (Maheep, Neelam, Bhavana, Seema, Kalyani, Riddhima) create endless laughter and drama.",
-        "thumbnail": "https://cdn.kinocheck.com/i/w=1200/rdq9l3i1fv.jpg",
-        "date": "19 Oct 2024",
-        "duration": "1h 8m"
-    },
-    6: {
-        "title": "Do Patti Stars: Kriti Sanon, Kajol & Shaheer Sheikh",
-        "description": "Kajol's contagious laughter pairs with Kriti Sanon's charm and Shaheer Sheikh's antics for an unforgettable mystery-filled comedy night.",
-        "thumbnail": "https://cdn.kinocheck.com/i/w=1200/rdq9l3i1fv.jpg",
-        "date": "26 Oct 2024",
+        "title": "Hassi Ka Tyohaar - With Ajay Devgn",
+        "description": "Superstar Ajay Devgn kicks off Season 5 with high-octane laughter, sharing hilarious behind-the-scenes stories and bantering with Kapil and the crazy crew.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wnnclP37G1eyEG6ciVnV1Ub9mvI.jpg",
+        "date": "26 Sep 2026",
         "duration": "1h 6m"
     },
-    7: {
-        "title": "Bhool Bhulaiyaa 3 Extravaganza: Kartik Aaryan, Vidya Balan & Tripti Dimri",
-        "description": "Rooh Baba meets OG Manjulika! Kartik Aaryan, Vidya Balan, Tripti Dimri, Rajpal Yadav, and director Anees Bazmee light up the stage with spooky fun.",
-        "thumbnail": "https://cdn.kinocheck.com/i/w=1200/rdq9l3i1fv.jpg",
-        "date": "02 Nov 2024",
-        "duration": "1h 12m"
+    2: {
+        "title": "Into the Vvan: Sidharth Malhotra & Tamannaah Bhatia",
+        "description": "Sidharth Malhotra and Tamannaah Bhatia bring infectious energy, romantic gossip, and dance moves as Kapil and the gang test their wit.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sJmw7lnVQKutGtNyaFi89ENhgR2.jpg",
+        "date": "03 Oct 2026",
+        "duration": "1h 6m"
     },
-    8: {
-        "title": "Musical Melody Night: Shreya Ghoshal & Badshah",
-        "description": "An electric fusion of soulful melodies and rap hits as singing sensation Shreya Ghoshal teams up with hip-hop superstar Badshah on Kapil's stage.",
-        "thumbnail": "https://cdn.kinocheck.com/i/w=1200/rdq9l3i1fv.jpg",
-        "date": "09 Nov 2024",
-        "duration": "1h 4m"
-    },
-    9: {
-        "title": "Cricket Legends: Sunil Gavaskar & Ravi Shastri",
-        "description": "Two iconic voices and legends of Indian cricket, Sunil Gavaskar and Ravi Shastri, trade vintage tales, hilarious commentary anecdotes, and cricket wisdom.",
-        "thumbnail": "https://cdn.kinocheck.com/i/w=1200/rdq9l3i1fv.jpg",
-        "date": "16 Nov 2024",
+    3: {
+        "title": "Beyond the Boundary - Ravi Shastri & Sunil Gavaskar",
+        "description": "Cricket royalty Ravi Shastri and Sunil Gavaskar grace the stage with vintage dressing-room tales, unfiltered commentary banters, and boundary-hitting humor.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fCFbAzzMBgJZnOkwwYywPMg0xH4.jpg",
+        "date": "10 Oct 2026",
         "duration": "1h 5m"
     },
-    10: {
-        "title": "Folk & Sufi Vibes: Satinder Sartaaj & Jasmine Sandlas",
-        "description": "Punjabi music royalty Satinder Sartaaj and Jasmine Sandlas ignite the stage with soulful Sufi poetry, electrifying folk rhythms, and non-stop laughter.",
-        "thumbnail": "https://cdn.kinocheck.com/i/w=1200/rdq9l3i1fv.jpg",
-        "date": "23 Nov 2024",
+    4: {
+        "title": "Royally Funny - Saif Ali Khan & Kareena Kapoor Khan",
+        "description": "Bollywood royalty Saif Ali Khan and Kareena Kapoor Khan join Kapil for an unforgettable royal night of unfiltered confessions, charm, and top-tier comedy.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rK0Z9hMxpi0YYXMOnnkxtlk56L7.jpg",
+        "date": "17 Oct 2026",
+        "duration": "1h 3m"
+    },
+    5: {
+        "title": "Music Ke Dhurandhar - Satinder Sartaaj & Jasmine Sandlas",
+        "description": "Punjabi music sensations Satinder Sartaaj and Jasmine Sandlas light up the stage with soulful melodies, energetic folk songs, and pure comedy mayhem.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mhuJXPN7rYFGDWgT2Rz55APiNwP.jpg",
+        "date": "24 Oct 2026",
+        "duration": "1h 4m"
+    },
+    6: {
+        "title": "Family Wali Diwali - Shahid Kapoor, Mira Kapoor & Ishaan Khatter",
+        "description": "A star-studded festive celebration with Shahid Kapoor, Mira Rajput Kapoor, and Ishaan Khatter spilling sibling secrets, family quirks, and festive laughter.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vxQ6PxFkudUYAW0rd9R9aR8HhDo.jpg",
+        "date": "31 Oct 2026",
         "duration": "1h 10m"
+    },
+    7: {
+        "title": "Yaaron Ki Mehfil - Pankaj Tripathi, Zakir Khan & Dr. Vikas Divyakirti",
+        "description": "An intellectual and rib-tickling gathering featuring Pankaj Tripathi, Zakir Khan, and Dr. Vikas Divyakirti sharing philosophy, life lessons, and raw humor.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3FAfKDdKQT2NU8a1ZbNWXNUaBBS.jpg",
+        "date": "07 Nov 2026",
+        "duration": "1h 4m"
+    },
+    8: {
+        "title": "Prem Bhara Parivaar - Sooraj Barjatya, Ayushmann Khurrana & Sharvari",
+        "description": "Sooraj Barjatya, Ayushmann Khurrana, and Sharvari celebrate timeless family cinema with heartwarming memories, musical trivia, and hilarious sketches.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ymNqvbcAB65WLXOs8DM1YZ4sBh6.jpg",
+        "date": "14 Nov 2026",
+        "duration": "1h 7m"
+    },
+    9: {
+        "title": "Sur Ki Rani, Rap Ka Badshah - Shreya Ghoshal & Badshah",
+        "description": "Melody queen Shreya Ghoshal and hip-hop hitmaker Badshah join forces for an extraordinary musical showdown, impromptu singing, and hysterical games.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jsQzyGoUpOTEueHhKGCVL752dQC.jpg",
+        "date": "21 Nov 2026",
+        "duration": "1h 11m"
+    },
+    10: {
+        "title": "Acting Ke Powerhouse - Ashutosh Rana & Manoj Bajpayee",
+        "description": "Acting legends Ashutosh Rana and Manoj Bajpayee join Kapil to share unforgettable theatre memories, intense dialogue showdowns, and boundless laughs.",
+        "thumbnail": "https://image.tmdb.org/t/p/original/tTnNTHThvJGwwoCIyeDyIbn9ze9.jpg",
+        "date": "28 Nov 2026",
+        "duration": "1h 7m"
     }
 }
 
@@ -171,8 +171,8 @@ def run_pipeline():
         meta = KAPIL_EPISODE_METADATA.get(ep_num, {})
         title = meta.get("title") or f"The Great Indian Kapil Show Episode {ep_num}"
         desc = meta.get("description") or f"Watch Kapil Sharma and celebrity guests bring joy and laughter in Episode {ep_num}."
-        thumb = meta.get("thumbnail") or "https://cdn.kinocheck.com/i/w=1200/rdq9l3i1fv.jpg"
-        date_str = meta.get("date") or "2024"
+        thumb = meta.get("thumbnail") or "https://image.tmdb.org/t/p/original/tTnNTHThvJGwwoCIyeDyIbn9ze9.jpg"
+        date_str = meta.get("date") or "2026"
         duration_str = meta.get("duration") or "1h 5m"
 
         ep_obj = {
@@ -218,7 +218,8 @@ def run_pipeline():
             "network": "Netflix",
             "genre": "Comedy, Talk Show",
             "host": "Kapil Sharma",
-            "backdrop": "https://cdn.kinocheck.com/i/w=1200/rdq9l3i1fv.jpg"
+            "backdrop": "https://image.tmdb.org/t/p/original/w8L2oVjsSRZdZ1Wcszot9cKZMRO.jpg",
+            "poster": "https://image.tmdb.org/t/p/original/tTnNTHThvJGwwoCIyeDyIbn9ze9.jpg"
         },
         "episodes": episodes_list,
         "last_scraped_cycle": datetime.now().strftime("%Y-%m-%d")

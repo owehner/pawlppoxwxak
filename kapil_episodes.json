@@ -7,18 +7,19 @@
     "network": "Netflix",
     "genre": "Comedy, Talk Show",
     "host": "Kapil Sharma",
-    "backdrop": "https://cdn.kinocheck.com/i/w=1200/rdq9l3i1fv.jpg"
+    "backdrop": "https://image.tmdb.org/t/p/original/w8L2oVjsSRZdZ1Wcszot9cKZMRO.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/tTnNTHThvJGwwoCIyeDyIbn9ze9.jpg"
   },
   "episodes": [
     {
       "id": "kapil-s05-e10",
-      "title": "Folk & Sufi Vibes: Satinder Sartaaj & Jasmine Sandlas",
+      "title": "Acting Ke Powerhouse - Ashutosh Rana & Manoj Bajpayee",
       "season": 5,
       "episode": 10,
-      "date": "23 Nov 2024",
-      "duration": "1h 10m",
-      "description": "Punjabi music royalty Satinder Sartaaj and Jasmine Sandlas ignite the stage with soulful Sufi poetry, electrifying folk rhythms, and non-stop laughter.",
-      "thumbnail": "https://cdn.kinocheck.com/i/w=1200/rdq9l3i1fv.jpg",
+      "date": "28 Nov 2026",
+      "duration": "1h 7m",
+      "description": "Acting legends Ashutosh Rana and Manoj Bajpayee join Kapil to share unforgettable theatre memories, intense dialogue showdowns, and boundless laughs.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/tTnNTHThvJGwwoCIyeDyIbn9ze9.jpg",
       "qualities": {
         "1080p": {
           "label": "1080p FHD",
@@ -44,13 +45,13 @@
     },
     {
       "id": "kapil-s05-e09",
-      "title": "Cricket Legends: Sunil Gavaskar & Ravi Shastri",
+      "title": "Sur Ki Rani, Rap Ka Badshah - Shreya Ghoshal & Badshah",
       "season": 5,
       "episode": 9,
-      "date": "16 Nov 2024",
-      "duration": "1h 5m",
-      "description": "Two iconic voices and legends of Indian cricket, Sunil Gavaskar and Ravi Shastri, trade vintage tales, hilarious commentary anecdotes, and cricket wisdom.",
-      "thumbnail": "https://cdn.kinocheck.com/i/w=1200/rdq9l3i1fv.jpg",
+      "date": "21 Nov 2026",
+      "duration": "1h 11m",
+      "description": "Melody queen Shreya Ghoshal and hip-hop hitmaker Badshah join forces for an extraordinary musical showdown, impromptu singing, and hysterical games.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jsQzyGoUpOTEueHhKGCVL752dQC.jpg",
       "qualities": {
         "1080p": {
           "label": "1080p FHD",
@@ -76,13 +77,13 @@
     },
     {
       "id": "kapil-s05-e08",
-      "title": "Musical Melody Night: Shreya Ghoshal & Badshah",
+      "title": "Prem Bhara Parivaar - Sooraj Barjatya, Ayushmann Khurrana & Sharvari",
       "season": 5,
       "episode": 8,
-      "date": "09 Nov 2024",
-      "duration": "1h 4m",
-      "description": "An electric fusion of soulful melodies and rap hits as singing sensation Shreya Ghoshal teams up with hip-hop superstar Badshah on Kapil's stage.",
-      "thumbnail": "https://cdn.kinocheck.com/i/w=1200/rdq9l3i1fv.jpg",
+      "date": "14 Nov 2026",
+      "duration": "1h 7m",
+      "description": "Sooraj Barjatya, Ayushmann Khurrana, and Sharvari celebrate timeless family cinema with heartwarming memories, musical trivia, and hilarious sketches.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ymNqvbcAB65WLXOs8DM1YZ4sBh6.jpg",
       "qualities": {
         "1080p": {
           "label": "1080p FHD",
@@ -108,13 +109,13 @@
     },
     {
       "id": "kapil-s05-e07",
-      "title": "Bhool Bhulaiyaa 3 Extravaganza: Kartik Aaryan, Vidya Balan & Tripti Dimri",
+      "title": "Yaaron Ki Mehfil - Pankaj Tripathi, Zakir Khan & Dr. Vikas Divyakirti",
       "season": 5,
       "episode": 7,
-      "date": "02 Nov 2024",
-      "duration": "1h 12m",
-      "description": "Rooh Baba meets OG Manjulika! Kartik Aaryan, Vidya Balan, Tripti Dimri, Rajpal Yadav, and director Anees Bazmee light up the stage with spooky fun.",
-      "thumbnail": "https://cdn.kinocheck.com/i/w=1200/rdq9l3i1fv.jpg",
+      "date": "07 Nov 2026",
+      "duration": "1h 4m",
+      "description": "An intellectual and rib-tickling gathering featuring Pankaj Tripathi, Zakir Khan, and Dr. Vikas Divyakirti sharing philosophy, life lessons, and raw humor.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/3FAfKDdKQT2NU8a1ZbNWXNUaBBS.jpg",
       "qualities": {
         "1080p": {
           "label": "1080p FHD",
@@ -140,13 +141,13 @@
     },
     {
       "id": "kapil-s05-e06",
-      "title": "Do Patti Stars: Kriti Sanon, Kajol & Shaheer Sheikh",
+      "title": "Family Wali Diwali - Shahid Kapoor, Mira Kapoor & Ishaan Khatter",
       "season": 5,
       "episode": 6,
-      "date": "26 Oct 2024",
-      "duration": "1h 6m",
-      "description": "Kajol's contagious laughter pairs with Kriti Sanon's charm and Shaheer Sheikh's antics for an unforgettable mystery-filled comedy night.",
-      "thumbnail": "https://cdn.kinocheck.com/i/w=1200/rdq9l3i1fv.jpg",
+      "date": "31 Oct 2026",
+      "duration": "1h 10m",
+      "description": "A star-studded festive celebration with Shahid Kapoor, Mira Rajput Kapoor, and Ishaan Khatter spilling sibling secrets, family quirks, and festive laughter.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vxQ6PxFkudUYAW0rd9R9aR8HhDo.jpg",
       "qualities": {
         "1080p": {
           "label": "1080p FHD",
@@ -172,13 +173,13 @@
     },
     {
       "id": "kapil-s05-e05",
-      "title": "Fabulous Lives vs Bollywood Wives Special",
+      "title": "Music Ke Dhurandhar - Satinder Sartaaj & Jasmine Sandlas",
       "season": 5,
       "episode": 5,
-      "date": "19 Oct 2024",
-      "duration": "1h 8m",
-      "description": "Karva Chauth glamour! The Bollywood Wives and Delhi Queens (Maheep, Neelam, Bhavana, Seema, Kalyani, Riddhima) create endless laughter and drama.",
-      "thumbnail": "https://cdn.kinocheck.com/i/w=1200/rdq9l3i1fv.jpg",
+      "date": "24 Oct 2026",
+      "duration": "1h 4m",
+      "description": "Punjabi music sensations Satinder Sartaaj and Jasmine Sandlas light up the stage with soulful melodies, energetic folk songs, and pure comedy mayhem.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/mhuJXPN7rYFGDWgT2Rz55APiNwP.jpg",
       "qualities": {
         "1080p": {
           "label": "1080p FHD",
@@ -204,13 +205,13 @@
     },
     {
       "id": "kapil-s05-e04",
-      "title": "Bebo's Unfiltered Glamour: Kareena Kapoor Khan",
+      "title": "Royally Funny - Saif Ali Khan & Kareena Kapoor Khan",
       "season": 5,
       "episode": 4,
-      "date": "12 Oct 2024",
-      "duration": "58m",
-      "description": "The queen of Bollywood, Kareena Kapoor Khan, graces the show with witty comebacks, iconic dialogues, and playful revelations with Kapil and the crew.",
-      "thumbnail": "https://cdn.kinocheck.com/i/w=1200/rdq9l3i1fv.jpg",
+      "date": "17 Oct 2026",
+      "duration": "1h 3m",
+      "description": "Bollywood royalty Saif Ali Khan and Kareena Kapoor Khan join Kapil for an unforgettable royal night of unfiltered confessions, charm, and top-tier comedy.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rK0Z9hMxpi0YYXMOnnkxtlk56L7.jpg",
       "qualities": {
         "1080p": {
           "label": "1080p FHD",
@@ -236,13 +237,13 @@
     },
     {
       "id": "kapil-s05-e03",
-      "title": "T20 World Champions: Rohit Sharma, Surya, Axar, Arshdeep & Dube",
+      "title": "Beyond the Boundary - Ravi Shastri & Sunil Gavaskar",
       "season": 5,
       "episode": 3,
-      "date": "05 Oct 2024",
-      "duration": "1h 14m",
-      "description": "The heroes of Indian cricket take the stage! Rohit Sharma leads the World Cup squad in sharing dressing room secrets, celebration stories, and cricket masti.",
-      "thumbnail": "https://cdn.kinocheck.com/i/w=1200/rdq9l3i1fv.jpg",
+      "date": "10 Oct 2026",
+      "duration": "1h 5m",
+      "description": "Cricket royalty Ravi Shastri and Sunil Gavaskar grace the stage with vintage dressing-room tales, unfiltered commentary banters, and boundary-hitting humor.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/fCFbAzzMBgJZnOkwwYywPMg0xH4.jpg",
       "qualities": {
         "1080p": {
           "label": "1080p FHD",
@@ -268,13 +269,13 @@
     },
     {
       "id": "kapil-s05-e02",
-      "title": "Devara Magic: Jr. NTR, Janhvi Kapoor & Saif Ali Khan",
+      "title": "Into the Vvan: Sidharth Malhotra & Tamannaah Bhatia",
       "season": 5,
       "episode": 2,
-      "date": "28 Sep 2024",
-      "duration": "1h 2m",
-      "description": "High-octane entertainment as pan-India superstar Jr. NTR joins Janhvi Kapoor and Saif Ali Khan for an evening of dance, fun roasts, and unmissable comedy.",
-      "thumbnail": "https://cdn.kinocheck.com/i/w=1200/rdq9l3i1fv.jpg",
+      "date": "03 Oct 2026",
+      "duration": "1h 6m",
+      "description": "Sidharth Malhotra and Tamannaah Bhatia bring infectious energy, romantic gossip, and dance moves as Kapil and the gang test their wit.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/sJmw7lnVQKutGtNyaFi89ENhgR2.jpg",
       "qualities": {
         "1080p": {
           "label": "1080p FHD",
@@ -300,13 +301,13 @@
     },
     {
       "id": "kapil-s05-e01",
-      "title": "Jigra Team: Alia Bhatt, Vedang Raina & Karan Johar",
+      "title": "Hassi Ka Tyohaar - With Ajay Devgn",
       "season": 5,
       "episode": 1,
-      "date": "21 Sep 2024",
-      "duration": "1h 5m",
-      "description": "Alia Bhatt and Vedang Raina bring the house down with Karan Johar as they share hilarious behind-the-scenes secrets, sisterly banter, and laugh-out-loud moments.",
-      "thumbnail": "https://cdn.kinocheck.com/i/w=1200/rdq9l3i1fv.jpg",
+      "date": "26 Sep 2026",
+      "duration": "1h 6m",
+      "description": "Superstar Ajay Devgn kicks off Season 5 with high-octane laughter, sharing hilarious behind-the-scenes stories and bantering with Kapil and the crazy crew.",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wnnclP37G1eyEG6ciVnV1Ub9mvI.jpg",
       "qualities": {
         "1080p": {
           "label": "1080p FHD",
