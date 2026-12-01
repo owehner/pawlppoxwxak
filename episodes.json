@@ -10,37 +10,70 @@
   },
   "episodes": [
     {
-      "id": "bb-s20-e85",
-      "title": "Bigg Boss Season 20 Episode 85",
+      "id": "bb-s20-e86",
+      "title": "Bigg Boss Season 20 Episode 86",
       "season": 20,
-      "episode": 85,
-      "date": "29 Nov 2026",
+      "episode": 86,
+      "date": "01 Dec 2026",
       "duration": "1h 30m",
-      "description": "Catch all the uncut drama, nominations, and weekend action of Bigg Boss Season 20 Episode 85.",
+      "description": "Catch all the uncut drama, nominations, and weekend action of Bigg Boss Season 20 Episode 86.",
       "thumbnail": "https://resizer-acm.eco.astro.com.my/tr:w-1920,q:75,f-webp/https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000381X990934.jpg",
       "qualities": {
         "1080p": {
           "label": "1080p FHD",
           "size": "909 MB",
-          "HubCloud-stream": "3i6jlfhxpa5au13",
-          "GDFlix-stream": "nDEVpZ18lJm9ol3"
+          "HubCloud-stream": "ljq27bolqtt17po",
+          "GDFlix-stream": "hJAauzsdeCG9VIg"
         },
         "720p": {
           "label": "720p HD",
           "size": "398 MB",
-          "HubCloud-stream": "a77zxz1uhwhhafn",
-          "GDFlix-stream": "A7h2Z830wAxLXHO"
+          "HubCloud-stream": "qt41t14tt11vv7p",
+          "GDFlix-stream": "UzlEI8dmAlwEREb"
         },
         "480p": {
           "label": "480p SD",
           "size": "186 MB",
-          "HubCloud-stream": "8y1rrswg7ars0d0",
-          "GDFlix-stream": "kXjIJgWVq7PWRmy"
+          "HubCloud-stream": "gy7wbghjcnmyzyk",
+          "GDFlix-stream": "xlOefjGhDrRd7Dt"
         }
       },
-      "HubCloud-stream": "3i6jlfhxpa5au13",
-      "GDFlix-stream": "nDEVpZ18lJm9ol3",
+      "HubCloud-stream": "ljq27bolqtt17po",
+      "GDFlix-stream": "hJAauzsdeCG9VIg",
       "hotstar_id": ""
+    },
+    {
+      "id": "bb-s20-e85",
+      "title": "BBHin Day 84: Maatrubhumi Stars Take Over the House",
+      "season": 20,
+      "episode": 85,
+      "date": "29 Nov 2026",
+      "duration": "1h 30m",
+      "description": "Salman calls out Scout and Gullu, while Chitrangada Singh and Apoorva Lakhia add Maatrubhumi magic. As secrets and suspicions surface, an eviction shocks the house.",
+      "thumbnail": "https://img10.hotstar.com/image/upload/f_auto,w_720,q_75/sources/r1/cms/prod/1019/1795960501019-h",
+      "qualities": {
+        "1080p": {
+          "label": "1080p FHD",
+          "size": "909 MB",
+          "HubCloud-stream": "hcechcwbsrhicjs",
+          "GDFlix-stream": "TmvdjfsY7DAFpyP"
+        },
+        "720p": {
+          "label": "720p HD",
+          "size": "398 MB",
+          "HubCloud-stream": "4ksfulzgcbmek4b",
+          "GDFlix-stream": "djdC48yfHIPpUkJ"
+        },
+        "480p": {
+          "label": "480p SD",
+          "size": "186 MB",
+          "HubCloud-stream": "2i3u1qvkpdktpnt",
+          "GDFlix-stream": "wZPjZKVJnDpDKRh"
+        }
+      },
+      "HubCloud-stream": "hcechcwbsrhicjs",
+      "GDFlix-stream": "TmvdjfsY7DAFpyP",
+      "hotstar_id": "1271702384"
     },
     {
       "id": "bb-s20-e84",
