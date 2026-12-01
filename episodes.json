@@ -11,13 +11,13 @@
   "episodes": [
     {
       "id": "bb-s20-e86",
-      "title": "Bigg Boss Season 20 Episode 86",
+      "title": "BBHin Day 85: Tears, Twists and Nominations",
       "season": 20,
       "episode": 86,
-      "date": "01 Dec 2026",
+      "date": "30 Nov 2026",
       "duration": "1h 30m",
-      "description": "Catch all the uncut drama, nominations, and weekend action of Bigg Boss Season 20 Episode 86.",
-      "thumbnail": "https://resizer-acm.eco.astro.com.my/tr:w-1920,q:75,f-webp/https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000381X990934.jpg",
+      "description": "Scout breaks down after Love's exit, and Yung steps in to console him. Room No. 20 opens, and nominations take an unexpected twist. What awaits the stunned Gharwaales?",
+      "thumbnail": "https://img10.hotstar.com/image/upload/f_auto,w_720,q_75/sources/r1/cms/prod/8436/1796047338436-h",
       "qualities": {
         "1080p": {
           "label": "1080p FHD",
@@ -40,7 +40,7 @@
       },
       "HubCloud-stream": "ljq27bolqtt17po",
       "GDFlix-stream": "hJAauzsdeCG9VIg",
-      "hotstar_id": ""
+      "hotstar_id": "1271702385"
     },
     {
       "id": "bb-s20-e85",
@@ -48,7 +48,7 @@
       "season": 20,
       "episode": 85,
       "date": "29 Nov 2026",
-      "duration": "1h 30m",
+      "duration": "1h 27m",
       "description": "Salman calls out Scout and Gullu, while Chitrangada Singh and Apoorva Lakhia add Maatrubhumi magic. As secrets and suspicions surface, an eviction shocks the house.",
       "thumbnail": "https://img10.hotstar.com/image/upload/f_auto,w_720,q_75/sources/r1/cms/prod/1019/1795960501019-h",
       "qualities": {
@@ -2847,5 +2847,6 @@
       "GDFlix-stream": "XDbwhxWGkCO79Ff",
       "hotstar_id": "1271696661"
     }
-  ]
+  ],
+  "last_scraped_cycle": "2026-12-01"
 }
