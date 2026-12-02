@@ -11,6 +11,7 @@ import os
 import re
 import json
 import argparse
+import urllib.parse
 import urllib.request
 import subprocess
 from datetime import datetime
@@ -109,6 +110,72 @@ def clean_episode_title(filename, ep_num):
     return f"Episode {ep_num}"
 
 
+def resolve_gdflix_streams(file_id):
+    """
+    Resolves direct playable streams (Cloudflare R2, InstantDL GoogleCDN, PixelDrain)
+    from new10.gdflix.io / dudu.gdflix.vip so playback works even when CF Worker IPs get 403.
+    """
+    streams = []
+    seen = set()
+
+    def push_stream(server, name, url):
+        if not url or url in seen:
+            return
+        seen.add(url)
+        streams.append({
+            "server": server,
+            "name": name,
+            "provider": "GDFlix",
+            "url": url,
+            "type": "direct_video"
+        })
+
+    html = ""
+    for base in ["https://dudu.gdflix.vip", "https://new10.gdflix.io"]:
+        try:
+            html = fetch_url(f"{base}/file/{file_id}", timeout=12)
+            if html and len(html) > 1000 and ("instadl" in html or "r2.dev" in html or "pixeldrain" in html):
+                break
+        except Exception:
+            continue
+
+    if not html:
+        return streams
+
+    # 1. Cloudflare R2 (fastcdn-dl.pages.dev/?url=...)
+    r2_m = re.search(r'fastcdn-dl\.pages\.dev/\?url=([^"\'&\s<>]+)', html, re.IGNORECASE)
+    if r2_m:
+        decoded_r2 = urllib.parse.unquote(r2_m.group(1))
+        if decoded_r2.startswith("http"):
+            push_stream("r2_10gbps", "10Gbps Cloudflare R2", decoded_r2)
+
+    # 2. Instant DL (busycdn.instadl.* -> redirect ?url=video-downloads.googleusercontent.com)
+    insta_m = re.search(r'href=["\'](https?://busycdn\.instadl\.[^"\']+)["\']', html, re.IGNORECASE)
+    if insta_m:
+        try:
+            p = subprocess.run(
+                ["curl", "-sI", "--max-time", "8", "-H", f"User-Agent: {HEADERS['User-Agent']}", insta_m.group(1)],
+                capture_output=True, text=True, timeout=10
+            )
+            for line in p.stdout.splitlines():
+                if line.lower().startswith("location:"):
+                    loc = line.split(":", 1)[1].strip()
+                    u_m = re.search(r'[?&]url=(https?[^&]+)', loc)
+                    final_url = urllib.parse.unquote(u_m.group(1)) if u_m else loc
+                    if "googleusercontent.com" in final_url or "pages.dev" not in final_url:
+                        push_stream("instadl_10gbps", "Instant DL 10Gbps", final_url)
+                    break
+        except Exception:
+            pass
+
+    # 3. PixelDrain Direct API
+    pd_m = re.search(r'https?://pixeldrain\.[^/"\']+/u/([a-zA-Z0-9]+)', html, re.IGNORECASE)
+    if pd_m:
+        push_stream("pixeldrain", "PixelDrain HD", f"https://pixeldrain.dev/api/file/{pd_m.group(1)}")
+
+    return streams
+
+
 def scrape_pack(pack_url):
     html = fetch_url(pack_url)
     episodes = {}
@@ -163,6 +230,8 @@ def run_pipeline(pack_url=DEFAULT_PACK_URL):
         thumb = meta.get("thumbnail") or "https://image.tmdb.org/t/p/w780/iZ8EtGAqKWZdRJPzWfFseNfVxjh.jpg"
         date_str = meta.get("date") or "03 Dec 2026"
         duration_str = meta.get("duration") or "42m"
+        direct_streams = resolve_gdflix_streams(item["gdflix"])
+        print(f"    EP {ep_num:02d} ({title}): resolved {len(direct_streams)} direct stream(s)")
 
         ep_obj = {
             "id": f"panchayat-s{item['season']:02d}-e{ep_num:02d}",
@@ -178,9 +247,11 @@ def run_pipeline(pack_url=DEFAULT_PACK_URL):
                     "label": "1080p AMZN WEB-DL",
                     "size": item["size"],
                     "HubCloud-stream": None,
-                    "GDFlix-stream": item["gdflix"]
+                    "GDFlix-stream": item["gdflix"],
+                    "streams": direct_streams
                 }
             },
+            "streams": direct_streams,
             "HubCloud-stream": None,
             "GDFlix-stream": item["gdflix"]
         }
