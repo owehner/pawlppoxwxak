@@ -295,6 +295,7 @@ def get_stream_file_size(provider_type, file_id):
     return ""
 
 HOTSTAR_SHOW_URL = "https://www.hotstar.com/in/shows/bigg-boss/1971002586"
+HOTSTAR_BFF_DESC_API = "https://www.hotstar.com/api/internal/bff/v2/pages/2902/spaces/10730/widgets/79631/widgets/168/items?content_id=1971002586&page_enum=detail&season_content_id=1271669715&season_id=1271669715&token=%7B%22pageNo%22%3A1%2C%22pageSize%22%3A25%2C%22sortOrder%22%3A%22desc%22%7D&wti_name=EpisodeNavigation"
 HOTSTAR_BFF_API = "https://www.hotstar.com/api/internal/bff/v2/pages/2902/spaces/10730/widgets/79631/widgets/168?content_id=1971002586&page_enum=detail&season_content_id=1271669715&season_id=1271669715&wti_name=EpisodeNavigation"
 HOTSTAR_GUEST_TOKEN = "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ7XCJoSWRcIjpcImFmOTVlYzJhOWRhMDQ5OWQ4NDhjYThmOTAxZmUzM2EwXCIsXCJwSWRcIjpcImMzNmI1OTgzNTU5MTQyYTM4MmEwY2JjNjY2OWIxZDM3XCIsXCJkd0hpZFwiOlwiNzVmZThlMmE0OWFhODk2ODJjOGYzYTg3YWU5NmMyNzEzM2ExNDIyNTc1YjZiNzVjM2NiOWFjNWU2MWE1MTBjY1wiLFwiZHdQaWRcIjpcIjgzMDI1NjQ4OTFjY2UxMDc3NmU4NmU0ZjE3YWY5N2M3ODJjMGE4MjQ1MjU0MWJjYWQyOGZmODI3ZTc5ZDg4NWJcIixcIm9sZEhpZFwiOlwiYWY5NWVjMmE5ZGEwNDk5ZDg0OGNhOGY5MDFmZTMzYTBcIixcIm9sZFBpZFwiOlwiYzM2YjU5ODM1NTkxNDJhMzgyYTBjYmM2NjY5YjFkMzdcIixcImlzUGlpVXNlck1pZ3JhdGVkXCI6ZmFsc2UsXCJuYW1lXCI6XCJZb3VcIixcImlwXCI6XCIyNDAxOjQ5MDA6OGY4MDo0OWVlOmRjZTI6NTU5ZTpkMzRjOmNiNWNcIixcImNvdW50cnlDb2RlXCI6XCJpblwiLFwiY3VzdG9tZXJUeXBlXCI6XCJudVwiLFwidHlwZVwiOlwiZ3Vlc3RcIixcImlzRW1haWxWZXJpZmllZFwiOmZhbHNlLFwiaXNQaG9uZVZlcmlmaWVkXCI6ZmFsc2UsXCJkZXZpY2VJZFwiOlwiM2EwNjFlLTExMGMzYy0xNWQ5YWUtMWE2MDBhXCIsXCJwcm9maWxlXCI6XCJBRFVMVFwiLFwidmVyc2lvblwiOlwidjJcIixcInN1YnNjcmlwdGlvbnNcIjp7XCJpblwiOnt9fSxcImlzc3VlZEF0XCI6MTc4ODg5MjA2MzUwNixcImRwaWRcIjpcImMzNmI1OTgzNTU5MTQyYTM4MmEwY2JjNjY2OWIxZDM3XCIsXCJzdFwiOjEsXCJkYXRhXCI6XCJDZ3dJQUNJSWtBR0Z6cHFTaURRS0JBZ0FRZ0FLQkFnQU9nQT1cIn0iLCJpc3MiOiJVTSIsImV4cCI6MTc4ODk3ODQ2MywianRpIjoiZjAyOTM3Yzg5NzNmNDRlNTlkMjNhMTJmYjI3MDAxZGYiLCJpYXQiOjE3ODg4OTIwNjMsImFwcElkIjoiIiwidGVuYW50IjoiIiwidmVyc2lvbiI6IjFfMCIsImF1ZCI6InVtX2FjY2VzcyJ9.2ZtsgMvkHFtBejWloGsCAZIfAZy_yqi5XMWDbKO2fXc"
 
@@ -334,12 +335,12 @@ def fetch_hotstar_metadata():
         except Exception as e:
             print(f"[*] Worker API {api_url} note: {e}")
 
-    # Method 2: Direct Hotstar Official BFF API with Pagination via curl
+    # Method 2: Direct Hotstar Official BFF API (Descending latest first, then fallback)
     try:
-        current_bff_url = HOTSTAR_BFF_API
+        current_bff_url = HOTSTAR_BFF_DESC_API
         pages_fetched = 0
         new_found = False
-        while current_bff_url and pages_fetched < 5:
+        while current_bff_url and pages_fetched < 3:
             pages_fetched += 1
             cmd = [
                 "curl", "-s", "--compressed",
@@ -373,7 +374,7 @@ def fetch_hotstar_metadata():
                         ep_num = int(m_ep.group(1))
                     elif any(month in val for month in ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]):
                         air_date = val
-                    elif "m" in val or "h" in val:
+                    elif re.search(r"^\d+\s*[hm]", val):
                         duration = val
 
                 if ep_num is not None and (ep_num not in episodes or not episodes[ep_num].get("title")):
@@ -602,7 +603,8 @@ def run_pipeline(dry_run=False, check_sizes=True, force=False):
             # Enrich existing episode if it has generic title or fallback backdrop
             if hs_info:
                 current_title = ep_obj.get("title", "")
-                if current_title.startswith("Bigg Boss Season 20 Episode") or not current_title:
+                was_fallback = current_title.startswith("Bigg Boss Season 20 Episode") or not current_title
+                if was_fallback:
                     ep_obj["title"] = hs_info["title"]
                     changes_count += 1
                     print(f"    [HOTSTAR] Enriched Episode {ep_num} title -> {hs_info['title']}")
@@ -615,11 +617,11 @@ def run_pipeline(dry_run=False, check_sizes=True, force=False):
                         ep_obj["thumbnail"] = hs_info["thumbnail"]
                         changes_count += 1
                         print(f"    [HOTSTAR] Enriched Episode {ep_num} thumbnail -> {hs_info['thumbnail']}")
-                if hs_info.get("date") and (not ep_obj.get("date") or ep_obj.get("date") == datetime.now().strftime("%d %b %Y")):
+                if hs_info.get("date") and (not ep_obj.get("date") or ep_obj.get("date") == datetime.now().strftime("%d %b %Y") or was_fallback):
                     if ep_obj.get("date") != hs_info["date"]:
                         ep_obj["date"] = hs_info["date"]
                         changes_count += 1
-                if hs_info.get("duration") and (not ep_obj.get("duration") or ep_obj.get("duration") == "1h 30m"):
+                if hs_info.get("duration") and (not ep_obj.get("duration") or ep_obj.get("duration") == "1h 30m" or was_fallback):
                     if ep_obj.get("duration") != hs_info["duration"]:
                         ep_obj["duration"] = hs_info["duration"]
                         changes_count += 1

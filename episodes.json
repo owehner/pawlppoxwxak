@@ -11,13 +11,13 @@
   "episodes": [
     {
       "id": "bb-s20-e87",
-      "title": "Bigg Boss Season 20 Episode 87",
+      "title": "BBHin Day 86: It Is Family Time!",
       "season": 20,
       "episode": 87,
-      "date": "02 Dec 2026",
-      "duration": "1h 30m",
-      "description": "Catch all the uncut drama, nominations, and weekend action of Bigg Boss Season 20 Episode 87.",
-      "thumbnail": "https://resizer-acm.eco.astro.com.my/tr:w-1920,q:75,f-webp/https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000381X990934.jpg",
+      "date": "1 Dec 2026",
+      "duration": "1h 11m",
+      "description": "Yung’s mother spends time with the Gharwaales, filling everyone with warmth. Amrapali and Qazi get a chance to meet their loved ones, but will they give up their shot at captaincy?",
+      "thumbnail": "https://img10.hotstar.com/image/upload/f_auto,w_720,q_75/sources/r1/cms/prod/8882/1796134158882-h",
       "qualities": {
         "1080p": {
           "label": "1080p FHD",
@@ -40,7 +40,7 @@
       },
       "HubCloud-stream": "qwrzoqlwzvowaav",
       "GDFlix-stream": "3lQY2Sh7uIsvdnh",
-      "hotstar_id": ""
+      "hotstar_id": "1271702386"
     },
     {
       "id": "bb-s20-e86",
@@ -2880,5 +2880,6 @@
       "GDFlix-stream": "XDbwhxWGkCO79Ff",
       "hotstar_id": "1271696661"
     }
-  ]
+  ],
+  "last_scraped_cycle": "2026-12-02"
 }
