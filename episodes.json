@@ -10,14 +10,47 @@
   },
   "episodes": [
     {
-      "id": "bb-s20-e88",
-      "title": "Bigg Boss Season 20 Episode 88",
+      "id": "bb-s20-e89",
+      "title": "Bigg Boss Season 20 Episode 89",
       "season": 20,
-      "episode": 88,
+      "episode": 89,
       "date": "03 Dec 2026",
       "duration": "1h 30m",
-      "description": "Catch all the uncut drama, nominations, and weekend action of Bigg Boss Season 20 Episode 88.",
+      "description": "Catch all the uncut drama, nominations, and weekend action of Bigg Boss Season 20 Episode 89.",
       "thumbnail": "https://resizer-acm.eco.astro.com.my/tr:w-1920,q:75,f-webp/https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000381X990934.jpg",
+      "qualities": {
+        "1080p": {
+          "label": "1080p FHD",
+          "size": "909 MB",
+          "HubCloud-stream": "e2k0ubjup5mvrhv",
+          "GDFlix-stream": null
+        },
+        "720p": {
+          "label": "720p HD",
+          "size": "398 MB",
+          "HubCloud-stream": "8taqtana5amnuq7",
+          "GDFlix-stream": null
+        },
+        "480p": {
+          "label": "480p SD",
+          "size": "186 MB",
+          "HubCloud-stream": "brvw1r7kucm4l7b",
+          "GDFlix-stream": null
+        }
+      },
+      "HubCloud-stream": "e2k0ubjup5mvrhv",
+      "GDFlix-stream": null,
+      "hotstar_id": ""
+    },
+    {
+      "id": "bb-s20-e88",
+      "title": "BBHin Day 87: Much-needed Reunions",
+      "season": 20,
+      "episode": 88,
+      "date": "2 Dec 2026",
+      "duration": "1h 9m",
+      "description": "The remaining Gharwaales anticipate the arrival of their family. Inside the ‘Circle of Temptation', Scout gets a chance to meet his loved ones, but the house ration is at stake!",
+      "thumbnail": "https://img10.hotstar.com/image/upload/f_auto,w_720,q_75/sources/r1/cms/prod/2172/1796221992172-h",
       "qualities": {
         "1080p": {
           "label": "1080p FHD",
@@ -40,7 +73,7 @@
       },
       "HubCloud-stream": "13aivy1p1snsnca",
       "GDFlix-stream": "gkFMp20gjBaynwv",
-      "hotstar_id": ""
+      "hotstar_id": "1271702387"
     },
     {
       "id": "bb-s20-e87",
