@@ -10,6 +10,39 @@
   },
   "episodes": [
     {
+      "id": "bb-s20-e88",
+      "title": "Bigg Boss Season 20 Episode 88",
+      "season": 20,
+      "episode": 88,
+      "date": "03 Dec 2026",
+      "duration": "1h 30m",
+      "description": "Catch all the uncut drama, nominations, and weekend action of Bigg Boss Season 20 Episode 88.",
+      "thumbnail": "https://resizer-acm.eco.astro.com.my/tr:w-1920,q:75,f-webp/https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000381X990934.jpg",
+      "qualities": {
+        "1080p": {
+          "label": "1080p FHD",
+          "size": "909 MB",
+          "HubCloud-stream": "13aivy1p1snsnca",
+          "GDFlix-stream": "gkFMp20gjBaynwv"
+        },
+        "720p": {
+          "label": "720p HD",
+          "size": "398 MB",
+          "HubCloud-stream": "ekqocsc1cbkmc7e",
+          "GDFlix-stream": "iXR4Po4v2DT8riR"
+        },
+        "480p": {
+          "label": "480p SD",
+          "size": "186 MB",
+          "HubCloud-stream": "dlbmqoqwboyggog",
+          "GDFlix-stream": "sJ5gD5pxtkkTe4s"
+        }
+      },
+      "HubCloud-stream": "13aivy1p1snsnca",
+      "GDFlix-stream": "gkFMp20gjBaynwv",
+      "hotstar_id": ""
+    },
+    {
       "id": "bb-s20-e87",
       "title": "BBHin Day 86: It Is Family Time!",
       "season": 20,
@@ -22,24 +55,24 @@
         "1080p": {
           "label": "1080p FHD",
           "size": "909 MB",
-          "HubCloud-stream": "qwrzoqlwzvowaav",
-          "GDFlix-stream": "3lQY2Sh7uIsvdnh"
+          "HubCloud-stream": "zxhrtzislkle7xx",
+          "GDFlix-stream": "NSujAVRJOV2ZZ1H"
         },
         "720p": {
           "label": "720p HD",
           "size": "398 MB",
-          "HubCloud-stream": "7s1e9o7jbs46s1x",
-          "GDFlix-stream": "7hEY6Rc55xVaEXf"
+          "HubCloud-stream": "xmpl9ap3kpmzxk3",
+          "GDFlix-stream": "F88lT2YsIITUp7M"
         },
         "480p": {
           "label": "480p SD",
           "size": "186 MB",
-          "HubCloud-stream": "qvv5qtmamtrj1im",
-          "GDFlix-stream": "GF4vOXjyDn2OOtR"
+          "HubCloud-stream": "6z6szwssnwngzjc",
+          "GDFlix-stream": "HPqSejdH9bfuyOg"
         }
       },
-      "HubCloud-stream": "qwrzoqlwzvowaav",
-      "GDFlix-stream": "3lQY2Sh7uIsvdnh",
+      "HubCloud-stream": "zxhrtzislkle7xx",
+      "GDFlix-stream": "NSujAVRJOV2ZZ1H",
       "hotstar_id": "1271702386"
     },
     {
@@ -2880,6 +2913,5 @@
       "GDFlix-stream": "XDbwhxWGkCO79Ff",
       "hotstar_id": "1271696661"
     }
-  ],
-  "last_scraped_cycle": "2026-12-02"
+  ]
 }

@@ -12,6 +12,38 @@
   },
   "episodes": [
     {
+      "id": "koffee-s09-e08",
+      "title": "Next-Gen Stars: Lakshya, Sharvari & Vedang Raina",
+      "season": 9,
+      "episode": 8,
+      "date": "02 Dec 2026",
+      "duration": "Upcoming",
+      "description": "Young Bollywood powerhouses Lakshya, Sharvari, and Vedang Raina bring youthful energy, academic flexes, and unfiltered debutant stories to the couch.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/ixcV23O00ydw6wfCNx1dwYmTRQ3.jpg",
+      "qualities": {
+        "1080p": {
+          "label": "1080p FHD",
+          "size": "1.2 GB",
+          "HubCloud-stream": "g5onc8n1xmh8z50",
+          "GDFlix-stream": null
+        },
+        "720p": {
+          "label": "720p HD",
+          "size": "550 MB",
+          "HubCloud-stream": "bd414zby4m4zttq",
+          "GDFlix-stream": null
+        },
+        "480p": {
+          "label": "480p SD",
+          "size": "220 MB",
+          "HubCloud-stream": "5uz5loavzavyb2v",
+          "GDFlix-stream": null
+        }
+      },
+      "HubCloud-stream": "g5onc8n1xmh8z50",
+      "GDFlix-stream": null
+    },
+    {
       "id": "koffee-s09-e07",
       "title": "Desi Swag: Akshay Kumar & Ravi Kishan",
       "season": 9,
@@ -236,5 +268,5 @@
       "GDFlix-stream": null
     }
   ],
-  "last_scraped_cycle": "2026-12-02"
+  "last_scraped_cycle": "2026-12-03"
 }
