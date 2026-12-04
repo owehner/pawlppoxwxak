@@ -10,6 +10,39 @@
   },
   "episodes": [
     {
+      "id": "bb-s20-e90",
+      "title": "Bigg Boss Season 20 Episode 90",
+      "season": 20,
+      "episode": 90,
+      "date": "04 Dec 2026",
+      "duration": "1h 30m",
+      "description": "Catch all the uncut drama, nominations, and weekend action of Bigg Boss Season 20 Episode 90.",
+      "thumbnail": "https://resizer-acm.eco.astro.com.my/tr:w-1920,q:75,f-webp/https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000381X990934.jpg",
+      "qualities": {
+        "1080p": {
+          "label": "1080p FHD",
+          "size": "909 MB",
+          "HubCloud-stream": "273ibm4vr11v5ys",
+          "GDFlix-stream": "7iw3qwPCodnQko8"
+        },
+        "720p": {
+          "label": "720p HD",
+          "size": "398 MB",
+          "HubCloud-stream": "yfiuovzg1vqlyqg",
+          "GDFlix-stream": "ji4zb6pTPYBQEv3"
+        },
+        "480p": {
+          "label": "480p SD",
+          "size": "186 MB",
+          "HubCloud-stream": "ekesfr9itrnkmjx",
+          "GDFlix-stream": "zyiX0AVg4TeCLCj"
+        }
+      },
+      "HubCloud-stream": "273ibm4vr11v5ys",
+      "GDFlix-stream": "7iw3qwPCodnQko8",
+      "hotstar_id": ""
+    },
+    {
       "id": "bb-s20-e89",
       "title": "BBHin Day 88: No Takraar, Only Pyaar",
       "season": 20,
@@ -55,23 +88,23 @@
         "1080p": {
           "label": "1080p FHD",
           "size": "909 MB",
-          "HubCloud-stream": "13aivy1p1snsnca",
+          "HubCloud-stream": "ccsjaj1idrcmjhp",
           "GDFlix-stream": "gkFMp20gjBaynwv"
         },
         "720p": {
           "label": "720p HD",
           "size": "398 MB",
-          "HubCloud-stream": "ekqocsc1cbkmc7e",
+          "HubCloud-stream": "gjd4h4ecmfl10x3",
           "GDFlix-stream": "iXR4Po4v2DT8riR"
         },
         "480p": {
           "label": "480p SD",
           "size": "186 MB",
-          "HubCloud-stream": "dlbmqoqwboyggog",
+          "HubCloud-stream": "4ddm4hgw5mcndfn",
           "GDFlix-stream": "sJ5gD5pxtkkTe4s"
         }
       },
-      "HubCloud-stream": "13aivy1p1snsnca",
+      "HubCloud-stream": "ccsjaj1idrcmjhp",
       "GDFlix-stream": "gkFMp20gjBaynwv",
       "hotstar_id": "1271702387"
     },
@@ -2946,6 +2979,5 @@
       "GDFlix-stream": "XDbwhxWGkCO79Ff",
       "hotstar_id": "1271696661"
     }
-  ],
-  "last_scraped_cycle": "2026-12-03"
+  ]
 }
