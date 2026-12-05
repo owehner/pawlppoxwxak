@@ -10,25 +10,58 @@
   },
   "episodes": [
     {
-      "id": "bb-s20-e90",
-      "title": "Bigg Boss Season 20 Episode 90",
+      "id": "bb-s20-e91",
+      "title": "Bigg Boss Season 20 Episode 91",
       "season": 20,
-      "episode": 90,
-      "date": "04 Dec 2026",
+      "episode": 91,
+      "date": "05 Dec 2026",
       "duration": "1h 30m",
-      "description": "Catch all the uncut drama, nominations, and weekend action of Bigg Boss Season 20 Episode 90.",
+      "description": "Catch all the uncut drama, nominations, and weekend action of Bigg Boss Season 20 Episode 91.",
       "thumbnail": "https://resizer-acm.eco.astro.com.my/tr:w-1920,q:75,f-webp/https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000381X990934.jpg",
       "qualities": {
         "1080p": {
           "label": "1080p FHD",
           "size": "909 MB",
-          "HubCloud-stream": "273ibm4vr11v5ys",
+          "HubCloud-stream": "etfon1mdefogmgc",
+          "GDFlix-stream": "HoVC75JwQg9aHTX"
+        },
+        "720p": {
+          "label": "720p HD",
+          "size": "398 MB",
+          "HubCloud-stream": "838dtn0tez30pt8",
+          "GDFlix-stream": "Q8gVmAH968xluyN"
+        },
+        "480p": {
+          "label": "480p SD",
+          "size": "186 MB",
+          "HubCloud-stream": "i693d1ru1a4asx6",
+          "GDFlix-stream": "3K0nO8XiuW6dwFC"
+        }
+      },
+      "HubCloud-stream": "etfon1mdefogmgc",
+      "GDFlix-stream": "HoVC75JwQg9aHTX",
+      "hotstar_id": ""
+    },
+    {
+      "id": "bb-s20-e90",
+      "title": "BBHin Day 89: Mahhi Meets Her Kids",
+      "season": 20,
+      "episode": 90,
+      "date": "4 Dec 2026",
+      "duration": "1h 8m",
+      "description": "Qazi recreates his iconic rockstar moment with Gullu’s grandfather and Kanika’s father. Endless tears and hugs follow as Mahhi finally meets her kids!",
+      "thumbnail": "https://img10.hotstar.com/image/upload/f_auto,w_720,q_75/sources/r1/cms/prod/7450/1796395617450-h",
+      "qualities": {
+        "1080p": {
+          "label": "1080p FHD",
+          "size": "909 MB",
+          "HubCloud-stream": "hbetj0cx1k5e15x",
           "GDFlix-stream": "7iw3qwPCodnQko8"
         },
         "720p": {
           "label": "720p HD",
           "size": "398 MB",
-          "HubCloud-stream": "yfiuovzg1vqlyqg",
+          "HubCloud-stream": "uqqr21lmdmmpbiy",
           "GDFlix-stream": "ji4zb6pTPYBQEv3"
         },
         "480p": {
@@ -38,9 +71,9 @@
           "GDFlix-stream": "zyiX0AVg4TeCLCj"
         }
       },
-      "HubCloud-stream": "273ibm4vr11v5ys",
+      "HubCloud-stream": "hbetj0cx1k5e15x",
       "GDFlix-stream": "7iw3qwPCodnQko8",
-      "hotstar_id": ""
+      "hotstar_id": "1271702389"
     },
     {
       "id": "bb-s20-e89",
