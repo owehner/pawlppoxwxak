@@ -12,6 +12,38 @@
   },
   "episodes": [
     {
+      "id": "kapil-s05-e11",
+      "title": "The Great Indian Kapil Show Episode 11",
+      "season": 5,
+      "episode": 11,
+      "date": "2026",
+      "duration": "1h 5m",
+      "description": "Watch Kapil Sharma and celebrity guests bring joy and laughter in Episode 11.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/tTnNTHThvJGwwoCIyeDyIbn9ze9.jpg",
+      "qualities": {
+        "1080p": {
+          "label": "1080p FHD",
+          "size": "1.31 GB",
+          "HubCloud-stream": "rpmhqpeenqopzlq",
+          "GDFlix-stream": null
+        },
+        "720p": {
+          "label": "720p HD",
+          "size": "580 MB",
+          "HubCloud-stream": "3jo3xedb7otkk7k",
+          "GDFlix-stream": null
+        },
+        "480p": {
+          "label": "480p SD",
+          "size": "240 MB",
+          "HubCloud-stream": "0dawcic6coiwf4p",
+          "GDFlix-stream": null
+        }
+      },
+      "HubCloud-stream": "rpmhqpeenqopzlq",
+      "GDFlix-stream": null
+    },
+    {
       "id": "kapil-s05-e10",
       "title": "Acting Ke Powerhouse - Ashutosh Rana & Manoj Bajpayee",
       "season": 5,

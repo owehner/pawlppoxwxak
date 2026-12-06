@@ -11,13 +11,13 @@
   "episodes": [
     {
       "id": "bb-s20-e91",
-      "title": "Bigg Boss Season 20 Episode 91",
+      "title": "BBHin Day 90: Karan Johar Gives a Reality Check",
       "season": 20,
       "episode": 91,
-      "date": "05 Dec 2026",
-      "duration": "1h 30m",
-      "description": "Catch all the uncut drama, nominations, and weekend action of Bigg Boss Season 20 Episode 91.",
-      "thumbnail": "https://resizer-acm.eco.astro.com.my/tr:w-1920,q:75,f-webp/https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000381X990934.jpg",
+      "date": "5 Dec 2026",
+      "duration": "1h 7m",
+      "description": "Karan Johar gives the Gharwaales a reality check as they critique each other's game. An unexpected announcement leaves everyone stunned.",
+      "thumbnail": "https://img10.hotstar.com/image/upload/f_auto,w_720,q_75/sources/r1/cms/prod/2734/1796478032734-h",
       "qualities": {
         "1080p": {
           "label": "1080p FHD",
@@ -40,7 +40,7 @@
       },
       "HubCloud-stream": "etfon1mdefogmgc",
       "GDFlix-stream": "HoVC75JwQg9aHTX",
-      "hotstar_id": ""
+      "hotstar_id": "1271702390"
     },
     {
       "id": "bb-s20-e90",
@@ -3012,5 +3012,6 @@
       "GDFlix-stream": "XDbwhxWGkCO79Ff",
       "hotstar_id": "1271696661"
     }
-  ]
+  ],
+  "last_scraped_cycle": "2026-12-06"
 }
