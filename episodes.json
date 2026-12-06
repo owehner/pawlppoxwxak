@@ -10,6 +10,39 @@
   },
   "episodes": [
     {
+      "id": "bb-s20-e92",
+      "title": "Bigg Boss Season 20 Episode 92",
+      "season": 20,
+      "episode": 92,
+      "date": "06 Dec 2026",
+      "duration": "1h 30m",
+      "description": "Catch all the uncut drama, nominations, and weekend action of Bigg Boss Season 20 Episode 92.",
+      "thumbnail": "https://resizer-acm.eco.astro.com.my/tr:w-1920,q:75,f-webp/https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000381X990934.jpg",
+      "qualities": {
+        "1080p": {
+          "label": "1080p FHD",
+          "size": "909 MB",
+          "HubCloud-stream": "ndbvogpdt4sndkk",
+          "GDFlix-stream": "AA7rSo2aAuTD8cy"
+        },
+        "720p": {
+          "label": "720p HD",
+          "size": "398 MB",
+          "HubCloud-stream": "ptbd2b28n3tnelf",
+          "GDFlix-stream": "yHOSLp2bwymm4n7"
+        },
+        "480p": {
+          "label": "480p SD",
+          "size": "186 MB",
+          "HubCloud-stream": "xftj1yfktqvayxd",
+          "GDFlix-stream": "XXcqjax2kC6XYVy"
+        }
+      },
+      "HubCloud-stream": "ndbvogpdt4sndkk",
+      "GDFlix-stream": "AA7rSo2aAuTD8cy",
+      "hotstar_id": ""
+    },
+    {
       "id": "bb-s20-e91",
       "title": "BBHin Day 90: Karan Johar Gives a Reality Check",
       "season": 20,
@@ -22,24 +55,24 @@
         "1080p": {
           "label": "1080p FHD",
           "size": "909 MB",
-          "HubCloud-stream": "etfon1mdefogmgc",
-          "GDFlix-stream": "HoVC75JwQg9aHTX"
+          "HubCloud-stream": "hnh8sirsfv8pz1n",
+          "GDFlix-stream": "iVHYsHDAkMx1vOb"
         },
         "720p": {
           "label": "720p HD",
           "size": "398 MB",
-          "HubCloud-stream": "838dtn0tez30pt8",
-          "GDFlix-stream": "Q8gVmAH968xluyN"
+          "HubCloud-stream": "otiljlohclkha9c",
+          "GDFlix-stream": "sUh4Qeyg27oOjom"
         },
         "480p": {
           "label": "480p SD",
           "size": "186 MB",
-          "HubCloud-stream": "i693d1ru1a4asx6",
-          "GDFlix-stream": "3K0nO8XiuW6dwFC"
+          "HubCloud-stream": "kwhktbhlwkdhlrl",
+          "GDFlix-stream": "kYZAaH7jgOPmpc0"
         }
       },
-      "HubCloud-stream": "etfon1mdefogmgc",
-      "GDFlix-stream": "HoVC75JwQg9aHTX",
+      "HubCloud-stream": "hnh8sirsfv8pz1n",
+      "GDFlix-stream": "iVHYsHDAkMx1vOb",
       "hotstar_id": "1271702390"
     },
     {
@@ -3012,6 +3045,5 @@
       "GDFlix-stream": "XDbwhxWGkCO79Ff",
       "hotstar_id": "1271696661"
     }
-  ],
-  "last_scraped_cycle": "2026-12-06"
+  ]
 }
