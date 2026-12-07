@@ -11,13 +11,13 @@
   "episodes": [
     {
       "id": "bb-s20-e92",
-      "title": "Bigg Boss Season 20 Episode 92",
+      "title": "BBHin Day 91: Stalk, Mock, Block!",
       "season": 20,
       "episode": 92,
-      "date": "06 Dec 2026",
-      "duration": "1h 30m",
-      "description": "Catch all the uncut drama, nominations, and weekend action of Bigg Boss Season 20 Episode 92.",
-      "thumbnail": "https://resizer-acm.eco.astro.com.my/tr:w-1920,q:75,f-webp/https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000381X990934.jpg",
+      "date": "6 Dec 2026",
+      "duration": "1h 6m",
+      "description": "Karan Johar puts the Gharwaales through fun casting games and tough questions. A surprise eviction leaves everyone stunned.",
+      "thumbnail": "https://img10.hotstar.com/image/upload/f_auto,w_720,q_75/sources/r1/cms/prod/1482/1796565601482-h",
       "qualities": {
         "1080p": {
           "label": "1080p FHD",
@@ -40,7 +40,7 @@
       },
       "HubCloud-stream": "ndbvogpdt4sndkk",
       "GDFlix-stream": "AA7rSo2aAuTD8cy",
-      "hotstar_id": ""
+      "hotstar_id": "1271702391"
     },
     {
       "id": "bb-s20-e91",
@@ -3045,5 +3045,6 @@
       "GDFlix-stream": "XDbwhxWGkCO79Ff",
       "hotstar_id": "1271696661"
     }
-  ]
+  ],
+  "last_scraped_cycle": "2026-12-07"
 }
