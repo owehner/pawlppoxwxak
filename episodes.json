@@ -10,6 +10,39 @@
   },
   "episodes": [
     {
+      "id": "bb-s20-e93",
+      "title": "BBHin Day 92: Ticket to Finale",
+      "season": 20,
+      "episode": 93,
+      "date": "7 Dec 2026",
+      "duration": "1h 9m",
+      "description": "The penultimate week begins with the Masti-filled wedding of Tatsar. Tension elevates in the race for the ticket to the finale, where the house turns into a marketing company.",
+      "thumbnail": "https://img10.hotstar.com/image/upload/f_auto,w_720,q_75/sources/r1/cms/prod/6945/1796654936945-h",
+      "qualities": {
+        "1080p": {
+          "label": "1080p FHD",
+          "size": "909 MB",
+          "HubCloud-stream": "wizo2kc1gffmx1n",
+          "GDFlix-stream": "QGbnO1VlxkkIlhn"
+        },
+        "720p": {
+          "label": "720p HD",
+          "size": "398 MB",
+          "HubCloud-stream": "5hw5m6w9ypm9xv8",
+          "GDFlix-stream": "14P34e3S4CnvbQk"
+        },
+        "480p": {
+          "label": "480p SD",
+          "size": "186 MB",
+          "HubCloud-stream": "h171ovqzxvpq6l3",
+          "GDFlix-stream": "IbSdyOlbZBkgrCr"
+        }
+      },
+      "HubCloud-stream": "wizo2kc1gffmx1n",
+      "GDFlix-stream": "QGbnO1VlxkkIlhn",
+      "hotstar_id": "1271702392"
+    },
+    {
       "id": "bb-s20-e92",
       "title": "BBHin Day 91: Stalk, Mock, Block!",
       "season": 20,
@@ -3046,5 +3079,5 @@
       "hotstar_id": "1271696661"
     }
   ],
-  "last_scraped_cycle": "2026-12-07"
+  "last_scraped_cycle": "2026-12-08"
 }
