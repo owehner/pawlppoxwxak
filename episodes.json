@@ -88,24 +88,24 @@
         "1080p": {
           "label": "1080p FHD",
           "size": "909 MB",
-          "HubCloud-stream": "ndbvogpdt4sndkk",
-          "GDFlix-stream": "AA7rSo2aAuTD8cy"
+          "HubCloud-stream": "mxdpyhmemexyy1k",
+          "GDFlix-stream": "Ru5qCwLmlX2iGEQ"
         },
         "720p": {
           "label": "720p HD",
           "size": "398 MB",
-          "HubCloud-stream": "ptbd2b28n3tnelf",
-          "GDFlix-stream": "yHOSLp2bwymm4n7"
+          "HubCloud-stream": "punn86ujuzbz19x",
+          "GDFlix-stream": "Kl5xtozoEYpwreM"
         },
         "480p": {
           "label": "480p SD",
           "size": "186 MB",
-          "HubCloud-stream": "xftj1yfktqvayxd",
-          "GDFlix-stream": "XXcqjax2kC6XYVy"
+          "HubCloud-stream": "cak7fobj6lj6d2b",
+          "GDFlix-stream": "lKWDXYYlk1CQi7r"
         }
       },
-      "HubCloud-stream": "ndbvogpdt4sndkk",
-      "GDFlix-stream": "AA7rSo2aAuTD8cy",
+      "HubCloud-stream": "mxdpyhmemexyy1k",
+      "GDFlix-stream": "Ru5qCwLmlX2iGEQ",
       "hotstar_id": "1271702391"
     },
     {
@@ -3112,5 +3112,5 @@
       "hotstar_id": "1271696661"
     }
   ],
-  "last_scraped_cycle": "2026-12-08"
+  "last_scraped_cycle": "2026-12-09"
 }
