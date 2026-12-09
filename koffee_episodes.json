@@ -12,6 +12,38 @@
   },
   "episodes": [
     {
+      "id": "koffee-s09-e09",
+      "title": "Koffee with Karan Season 9 Episode 9",
+      "season": 9,
+      "episode": 9,
+      "date": "2023",
+      "duration": "55m",
+      "description": "Watch Karan Johar stir up secrets and laughter in Episode 9.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/xyaDqO917xzA0iQwtdMPHC5oJVV.jpg",
+      "qualities": {
+        "1080p": {
+          "label": "1080p FHD",
+          "size": "1.2 GB",
+          "HubCloud-stream": "oz5xqpmyrfobu71",
+          "GDFlix-stream": "Q8H7kXS8NkK9Ktl"
+        },
+        "720p": {
+          "label": "720p HD",
+          "size": "550 MB",
+          "HubCloud-stream": "z2atj1fa5xtlt5j",
+          "GDFlix-stream": "BnMu80qya3oaqgq"
+        },
+        "480p": {
+          "label": "480p SD",
+          "size": "220 MB",
+          "HubCloud-stream": "taga00exb7rn6bt",
+          "GDFlix-stream": "N8VwUPgZ64qgg4L"
+        }
+      },
+      "HubCloud-stream": "oz5xqpmyrfobu71",
+      "GDFlix-stream": "Q8H7kXS8NkK9Ktl"
+    },
+    {
       "id": "koffee-s09-e08",
       "title": "Next-Gen Stars: Lakshya, Sharvari & Vedang Raina",
       "season": 9,

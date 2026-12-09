@@ -10,6 +10,39 @@
   },
   "episodes": [
     {
+      "id": "bb-s20-e95",
+      "title": "Bigg Boss Season 20 Episode 95",
+      "season": 20,
+      "episode": 95,
+      "date": "09 Dec 2026",
+      "duration": "1h 30m",
+      "description": "Catch all the uncut drama, nominations, and weekend action of Bigg Boss Season 20 Episode 95.",
+      "thumbnail": "https://resizer-acm.eco.astro.com.my/tr:w-1920,q:75,f-webp/https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000381X990934.jpg",
+      "qualities": {
+        "1080p": {
+          "label": "1080p FHD",
+          "size": "909 MB",
+          "HubCloud-stream": "fgk1qc2kwewuacv",
+          "GDFlix-stream": "Z3oMXBPrzXEtCY0"
+        },
+        "720p": {
+          "label": "720p HD",
+          "size": "398 MB",
+          "HubCloud-stream": "anylc716uoyuhll",
+          "GDFlix-stream": "uVtbaQ58gIucBRo"
+        },
+        "480p": {
+          "label": "480p SD",
+          "size": "186 MB",
+          "HubCloud-stream": "wyieycc1wsb1cyd",
+          "GDFlix-stream": "z2WhiYA1wsmfKAO"
+        }
+      },
+      "HubCloud-stream": "fgk1qc2kwewuacv",
+      "GDFlix-stream": "Z3oMXBPrzXEtCY0",
+      "hotstar_id": ""
+    },
+    {
       "id": "bb-s20-e94",
       "title": "BBHin Day 93: One Man Down!",
       "season": 20,
@@ -3111,6 +3144,5 @@
       "GDFlix-stream": "XDbwhxWGkCO79Ff",
       "hotstar_id": "1271696661"
     }
-  ],
-  "last_scraped_cycle": "2026-12-09"
+  ]
 }
