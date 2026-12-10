@@ -10,6 +10,39 @@
   },
   "episodes": [
     {
+      "id": "bb-s20-e96",
+      "title": "Bigg Boss Season 20 Episode 96",
+      "season": 20,
+      "episode": 96,
+      "date": "10 Dec 2026",
+      "duration": "1h 30m",
+      "description": "Catch all the uncut drama, nominations, and weekend action of Bigg Boss Season 20 Episode 96.",
+      "thumbnail": "https://resizer-acm.eco.astro.com.my/tr:w-1920,q:75,f-webp/https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000381X990934.jpg",
+      "qualities": {
+        "1080p": {
+          "label": "1080p FHD",
+          "size": "909 MB",
+          "HubCloud-stream": "tdwoqjqd0qt0qnq",
+          "GDFlix-stream": "R3q8EyA5ey0Zcxn"
+        },
+        "720p": {
+          "label": "720p HD",
+          "size": "398 MB",
+          "HubCloud-stream": "n8uyuou3qiivj3o",
+          "GDFlix-stream": "lmSngEPmKhZaq30"
+        },
+        "480p": {
+          "label": "480p SD",
+          "size": "186 MB",
+          "HubCloud-stream": null,
+          "GDFlix-stream": null
+        }
+      },
+      "HubCloud-stream": "tdwoqjqd0qt0qnq",
+      "GDFlix-stream": "R3q8EyA5ey0Zcxn",
+      "hotstar_id": ""
+    },
+    {
       "id": "bb-s20-e95",
       "title": "BBHin Day 94: Round Two Is On",
       "season": 20,
@@ -3144,6 +3177,5 @@
       "GDFlix-stream": "XDbwhxWGkCO79Ff",
       "hotstar_id": "1271696661"
     }
-  ],
-  "last_scraped_cycle": "2026-12-10"
+  ]
 }
