@@ -10,6 +10,39 @@
   },
   "episodes": [
     {
+      "id": "bb-s20-e99",
+      "title": "Bigg Boss Season 20 Episode 99",
+      "season": 20,
+      "episode": 99,
+      "date": "13 Dec 2026",
+      "duration": "1h 30m",
+      "description": "Catch all the uncut drama, nominations, and weekend action of Bigg Boss Season 20 Episode 99.",
+      "thumbnail": "https://resizer-acm.eco.astro.com.my/tr:w-1920,q:75,f-webp/https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000381X990934.jpg",
+      "qualities": {
+        "1080p": {
+          "label": "1080p FHD",
+          "size": "909 MB",
+          "HubCloud-stream": "ugtnlsnw8l1eenl",
+          "GDFlix-stream": "CJMHFCvvxWUVH0L"
+        },
+        "720p": {
+          "label": "720p HD",
+          "size": "398 MB",
+          "HubCloud-stream": "1nezpkkuk0haksl",
+          "GDFlix-stream": "Pk0PjELEn5MqjvP"
+        },
+        "480p": {
+          "label": "480p SD",
+          "size": "186 MB",
+          "HubCloud-stream": "ncylhyzzazxmfly",
+          "GDFlix-stream": "HDEQhn6M8pe0yF9"
+        }
+      },
+      "HubCloud-stream": "ugtnlsnw8l1eenl",
+      "GDFlix-stream": "CJMHFCvvxWUVH0L",
+      "hotstar_id": ""
+    },
+    {
       "id": "bb-s20-e98",
       "title": "BBHin Day 97: Being Human Resources with Salman!",
       "season": 20,
@@ -22,24 +55,24 @@
         "1080p": {
           "label": "1080p FHD",
           "size": "909 MB",
-          "HubCloud-stream": "qyay4cqvnph7ium",
-          "GDFlix-stream": "dFZNkPv3vTt3GVW"
+          "HubCloud-stream": "qzz8ufqzt1t1i7s",
+          "GDFlix-stream": "c2q0pj5tde7TYAl"
         },
         "720p": {
           "label": "720p HD",
           "size": "398 MB",
-          "HubCloud-stream": "q4cipz3iizipodq",
-          "GDFlix-stream": "UDVHlSbMbYOsWLG"
+          "HubCloud-stream": "5lil42pwcoccpj2",
+          "GDFlix-stream": "k1HxJQ5pd07XKCr"
         },
         "480p": {
           "label": "480p SD",
           "size": "186 MB",
-          "HubCloud-stream": "ckwvagzvfbkbcvz",
-          "GDFlix-stream": "bb852Ndp5cWbb4b"
+          "HubCloud-stream": "2yjook0jvo966e0",
+          "GDFlix-stream": "UYdXBxBkiV4g1vn"
         }
       },
-      "HubCloud-stream": "qyay4cqvnph7ium",
-      "GDFlix-stream": "dFZNkPv3vTt3GVW",
+      "HubCloud-stream": "qzz8ufqzt1t1i7s",
+      "GDFlix-stream": "c2q0pj5tde7TYAl",
       "hotstar_id": "1271702397"
     },
     {
@@ -3243,6 +3276,5 @@
       "GDFlix-stream": "XDbwhxWGkCO79Ff",
       "hotstar_id": "1271696661"
     }
-  ],
-  "last_scraped_cycle": "2026-12-13"
+  ]
 }
