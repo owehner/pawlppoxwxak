@@ -11,36 +11,36 @@
   "episodes": [
     {
       "id": "bb-s20-e98",
-      "title": "Bigg Boss Season 20 Episode 98",
+      "title": "BBHin Day 97: Being Human Resources with Salman!",
       "season": 20,
       "episode": 98,
       "date": "12 Dec 2026",
-      "duration": "1h 30m",
-      "description": "Catch all the uncut drama, nominations, and weekend action of Bigg Boss Season 20 Episode 98.",
-      "thumbnail": "https://resizer-acm.eco.astro.com.my/tr:w-1920,q:75,f-webp/https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000381X990934.jpg",
+      "duration": "1h 11m",
+      "description": "Salman returns for the final Weekend Ka Vaar with a Katghara session and reality checks for the Gharwaales. Kanika and Aamrapali are called out and a shocking revelation stuns all!",
+      "thumbnail": "https://img10.hotstar.com/image/upload/f_auto,w_720,q_75/sources/r1/cms/prod/220/1797086890220-h",
       "qualities": {
         "1080p": {
           "label": "1080p FHD",
           "size": "909 MB",
-          "HubCloud-stream": "qzz8ufqzt1t1i7s",
-          "GDFlix-stream": "c2q0pj5tde7TYAl"
+          "HubCloud-stream": "qyay4cqvnph7ium",
+          "GDFlix-stream": "dFZNkPv3vTt3GVW"
         },
         "720p": {
           "label": "720p HD",
           "size": "398 MB",
-          "HubCloud-stream": "5lil42pwcoccpj2",
-          "GDFlix-stream": "k1HxJQ5pd07XKCr"
+          "HubCloud-stream": "q4cipz3iizipodq",
+          "GDFlix-stream": "UDVHlSbMbYOsWLG"
         },
         "480p": {
           "label": "480p SD",
           "size": "186 MB",
-          "HubCloud-stream": "2yjook0jvo966e0",
-          "GDFlix-stream": "UYdXBxBkiV4g1vn"
+          "HubCloud-stream": "ckwvagzvfbkbcvz",
+          "GDFlix-stream": "bb852Ndp5cWbb4b"
         }
       },
-      "HubCloud-stream": "qzz8ufqzt1t1i7s",
-      "GDFlix-stream": "c2q0pj5tde7TYAl",
-      "hotstar_id": ""
+      "HubCloud-stream": "qyay4cqvnph7ium",
+      "GDFlix-stream": "dFZNkPv3vTt3GVW",
+      "hotstar_id": "1271702397"
     },
     {
       "id": "bb-s20-e97",
@@ -55,24 +55,24 @@
         "1080p": {
           "label": "1080p FHD",
           "size": "909 MB",
-          "HubCloud-stream": "mrwxwwjrw7r7uwe",
-          "GDFlix-stream": "CNcYKSrQIDmuUH6"
+          "HubCloud-stream": "1rrmwt31kpih3xw",
+          "GDFlix-stream": "e9T23jTea3i7kJf"
         },
         "720p": {
           "label": "720p HD",
           "size": "398 MB",
-          "HubCloud-stream": "ee1ezvzmpppzsrr",
-          "GDFlix-stream": "Gw04MPv4fNpUko1"
+          "HubCloud-stream": "w9aqw8wkh8raxmw",
+          "GDFlix-stream": "WHbmoGl2qdvOolx"
         },
         "480p": {
           "label": "480p SD",
           "size": "186 MB",
-          "HubCloud-stream": "mw5q5r1w2q2k2ec",
-          "GDFlix-stream": "mHCuWlzMac8BOZD"
+          "HubCloud-stream": "grr0b0hhr1hhlwr",
+          "GDFlix-stream": "ADjSEm6y6Ktx51Z"
         }
       },
-      "HubCloud-stream": "mrwxwwjrw7r7uwe",
-      "GDFlix-stream": "CNcYKSrQIDmuUH6",
+      "HubCloud-stream": "1rrmwt31kpih3xw",
+      "GDFlix-stream": "e9T23jTea3i7kJf",
       "hotstar_id": "1271702396"
     },
     {
@@ -3243,5 +3243,6 @@
       "GDFlix-stream": "XDbwhxWGkCO79Ff",
       "hotstar_id": "1271696661"
     }
-  ]
+  ],
+  "last_scraped_cycle": "2026-12-13"
 }
