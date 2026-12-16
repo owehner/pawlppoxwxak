@@ -12,6 +12,38 @@
   },
   "episodes": [
     {
+      "id": "koffee-s09-e10",
+      "title": "Koffee with Karan Season 9 Episode 10",
+      "season": 9,
+      "episode": 10,
+      "date": "2023",
+      "duration": "55m",
+      "description": "Watch Karan Johar stir up secrets and laughter in Episode 10.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/xyaDqO917xzA0iQwtdMPHC5oJVV.jpg",
+      "qualities": {
+        "1080p": {
+          "label": "1080p FHD",
+          "size": "1.2 GB",
+          "HubCloud-stream": "611f636x9xnvc12",
+          "GDFlix-stream": null
+        },
+        "720p": {
+          "label": "720p HD",
+          "size": "550 MB",
+          "HubCloud-stream": "cimkmvovackptjr",
+          "GDFlix-stream": null
+        },
+        "480p": {
+          "label": "480p SD",
+          "size": "220 MB",
+          "HubCloud-stream": "hoze6vgcgvkvxgm",
+          "GDFlix-stream": null
+        }
+      },
+      "HubCloud-stream": "611f636x9xnvc12",
+      "GDFlix-stream": null
+    },
+    {
       "id": "koffee-s09-e09",
       "title": "Koffee with Karan Season 9 Episode 9",
       "season": 9,
