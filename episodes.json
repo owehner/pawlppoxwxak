@@ -10,14 +10,47 @@
   },
   "episodes": [
     {
-      "id": "bb-s20-e100",
-      "title": "Bigg Boss Season 20 Episode 100",
+      "id": "bb-s20-e101",
+      "title": "BBHin Day 100: An Explosive Media Round!",
       "season": 20,
-      "episode": 100,
+      "episode": 101,
       "date": "15 Dec 2026",
       "duration": "1h 30m",
-      "description": "Catch all the uncut drama, nominations, and weekend action of Bigg Boss Season 20 Episode 100.",
-      "thumbnail": "https://resizer-acm.eco.astro.com.my/tr:w-1920,q:75,f-webp/https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000381X990934.jpg",
+      "description": "The reunion party continues with great pomp. But the real drama begins with the much-awaited press round, where the Gharwaales get grilled with scathing questions!",
+      "thumbnail": "https://img10.hotstar.com/image/upload/f_auto,w_720,q_75/sources/r1/cms/prod/4913/1797344234913-h",
+      "qualities": {
+        "1080p": {
+          "label": "1080p FHD",
+          "size": "909 MB",
+          "HubCloud-stream": "wmmlknl4mdkdlkk",
+          "GDFlix-stream": null
+        },
+        "720p": {
+          "label": "720p HD",
+          "size": "398 MB",
+          "HubCloud-stream": "5vryvwja4sttafj",
+          "GDFlix-stream": null
+        },
+        "480p": {
+          "label": "480p SD",
+          "size": "186 MB",
+          "HubCloud-stream": "cmoarlcl81y6eac",
+          "GDFlix-stream": null
+        }
+      },
+      "HubCloud-stream": "wmmlknl4mdkdlkk",
+      "GDFlix-stream": null,
+      "hotstar_id": "1271702400"
+    },
+    {
+      "id": "bb-s20-e100",
+      "title": "BBHin Day 99: Time for a Grand Reunion",
+      "season": 20,
+      "episode": 100,
+      "date": "14 Dec 2026",
+      "duration": "1h 9m",
+      "description": "The party is about to begin as ex-contestants make a surprise entry, leading to emotional reunions. Tension sparks as Lovepreet confronts Yung for setting a narrative against her!",
+      "thumbnail": "https://img10.hotstar.com/image/upload/f_auto,w_720,q_75/sources/r1/cms/prod/5054/1797260285054-h",
       "qualities": {
         "1080p": {
           "label": "1080p FHD",
@@ -40,7 +73,7 @@
       },
       "HubCloud-stream": "zzpbetrrvaxsrtl",
       "GDFlix-stream": "8BoBLCSS6cqCmEX",
-      "hotstar_id": ""
+      "hotstar_id": "1271702399"
     },
     {
       "id": "bb-s20-e99",
@@ -3309,5 +3342,6 @@
       "GDFlix-stream": "XDbwhxWGkCO79Ff",
       "hotstar_id": "1271696661"
     }
-  ]
+  ],
+  "last_scraped_cycle": "2026-12-16"
 }
