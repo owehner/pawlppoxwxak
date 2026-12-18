@@ -11,69 +11,69 @@
   "episodes": [
     {
       "id": "bb-s20-e103",
-      "title": "Bigg Boss Season 20 Episode 103",
+      "title": "BBHin Day 102: Tick…Tick…Eviction Time!",
       "season": 20,
       "episode": 103,
       "date": "17 Dec 2026",
-      "duration": "1h 30m",
-      "description": "Catch all the uncut drama, nominations, and weekend action of Bigg Boss Season 20 Episode 103.",
-      "thumbnail": "https://resizer-acm.eco.astro.com.my/tr:w-1920,q:75,f-webp/https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000381X990934.jpg",
+      "duration": "1h 7m",
+      "description": "A shocking midnight elimination leaves everyone stunned, and the house gets its top 5! Ahead of the grand finale, the Gharwaales reflect on their journey in the house.",
+      "thumbnail": "https://img10.hotstar.com/image/upload/f_auto,w_720,q_75/sources/r1/cms/prod/9635/1797517269635-h",
       "qualities": {
         "1080p": {
           "label": "1080p FHD",
           "size": "909 MB",
-          "HubCloud-stream": "vrzajrk1f0cn1jc",
-          "GDFlix-stream": "bt1smgA5yn35696"
+          "HubCloud-stream": "uivjix1qiak1i3t",
+          "GDFlix-stream": "pTSjpmOg6G4CIGa"
         },
         "720p": {
           "label": "720p HD",
           "size": "398 MB",
-          "HubCloud-stream": "9xrkupruxaawy8x",
-          "GDFlix-stream": "OkHU6qEDRM8X7iu"
+          "HubCloud-stream": "k7aew1qolenygl5",
+          "GDFlix-stream": "R3SVTxmshjp30PE"
         },
         "480p": {
           "label": "480p SD",
           "size": "186 MB",
-          "HubCloud-stream": "tw9mvi1p19tbmv9",
-          "GDFlix-stream": "zDckPVG4ZtAU33H"
+          "HubCloud-stream": "zmnmxb6ndawoss1",
+          "GDFlix-stream": "2Vq0peLzXvcVKlJ"
         }
       },
-      "HubCloud-stream": "vrzajrk1f0cn1jc",
-      "GDFlix-stream": "bt1smgA5yn35696",
-      "hotstar_id": ""
+      "HubCloud-stream": "uivjix1qiak1i3t",
+      "GDFlix-stream": "pTSjpmOg6G4CIGa",
+      "hotstar_id": "1271702402"
     },
     {
       "id": "bb-s20-e102",
-      "title": "Bigg Boss Season 20 Episode 102",
+      "title": "BBHin Day 101: A Late Night Surprise",
       "season": 20,
       "episode": 102,
       "date": "16 Dec 2026",
-      "duration": "1h 30m",
-      "description": "Catch all the uncut drama, nominations, and weekend action of Bigg Boss Season 20 Episode 102.",
-      "thumbnail": "https://resizer-acm.eco.astro.com.my/tr:w-1920,q:75,f-webp/https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000381X990934.jpg",
+      "duration": "1h 6m",
+      "description": "The aftereffects of the media round make some Gharwaales recall the past, while Arishfa tries to clear the air with Qazi. BB plays a wake-up song late at night, puzzling everyone!",
+      "thumbnail": "https://img10.hotstar.com/image/upload/f_auto,w_720,q_75/sources/r1/cms/prod/131/1797434410131-h",
       "qualities": {
         "1080p": {
           "label": "1080p FHD",
           "size": "909 MB",
-          "HubCloud-stream": "emfy8am38pfrmyc",
-          "GDFlix-stream": "8TxvJrlrz57f9uS"
+          "HubCloud-stream": "7lukprobhsqtljz",
+          "GDFlix-stream": "00oERNvFKRd92tb"
         },
         "720p": {
           "label": "720p HD",
           "size": "398 MB",
-          "HubCloud-stream": "4ppbbksty740dkd",
-          "GDFlix-stream": "naVt0XGRkKcv3wb"
+          "HubCloud-stream": "lnvd8cgy8vm8syi",
+          "GDFlix-stream": "71Zt3ZAtTK5Nnot"
         },
         "480p": {
           "label": "480p SD",
           "size": "186 MB",
-          "HubCloud-stream": "93oc4otogcouorc",
-          "GDFlix-stream": "eVeEfzXW0sIrp4d"
+          "HubCloud-stream": "l13i3lhlppxphhp",
+          "GDFlix-stream": "huWy9toORT0HZyN"
         }
       },
-      "HubCloud-stream": "emfy8am38pfrmyc",
-      "GDFlix-stream": "8TxvJrlrz57f9uS",
-      "hotstar_id": ""
+      "HubCloud-stream": "7lukprobhsqtljz",
+      "GDFlix-stream": "00oERNvFKRd92tb",
+      "hotstar_id": "1271702401"
     },
     {
       "id": "bb-s20-e101",
@@ -3408,5 +3408,6 @@
       "GDFlix-stream": "XDbwhxWGkCO79Ff",
       "hotstar_id": "1271696661"
     }
-  ]
+  ],
+  "last_scraped_cycle": "2026-12-18"
 }
