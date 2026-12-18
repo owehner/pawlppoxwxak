@@ -29,6 +29,13 @@
           "GDFlix-stream": "4Iu7iBSp7xNY47c",
           "streams": [
             {
+              "server": "instadl_10gbps",
+              "name": "Instant DL 10Gbps",
+              "provider": "GDFlix",
+              "url": "https://video-downloads.googleusercontent.com/ADGPM2nxr6ZGhW_T0o-TXCjD6DEYmqeW8qi9iuFc_6RP-0Sj_yuob7IVcX1SM5fA8rdnuw6lJEeJZ8NMK8wdTMMwuu7DRzRR7CD05COyHg2_FS2E6N_rt8xpdNBjaO_LYYbjeH0_YxhY7hAv0iqjf321_NychEs49oBhZHpWctcmwpvVEHdriwuF1xn5klSSRzj7lcmMAqkVnGtgCXTJ2qSHYNlW7x_2L4hIlYvPaHV6cSSzHuLAiFGovVN-YyXoNiFWjXfylwm_f-OSUapR-unZErsC1XsFm_U3b34AozKEf_APJtE-GHxqZbrTKH_OM8RHPUZGA34BUUIajrHMVkKZNJlbzai_Ellu_0mvWmczevO3I5Kmj23srX4ona4pNL3wwnTlScYUSk5wSlgSYYxnvKy2fx9wX3UzLiCZ_XilE3zBtA9b4kLC7vQ7fPOeBe0xT8fVJtXsnHiWUA5om-cunH79F_53XrK5_RaqlFPX40VlcH3VJKVEdb2s2QVAQ4S9rm1QQ8y-tjctM9eMAVggL6dkYJumXTq-UNR_0jG0pltQBrwdasSXxT6axC3qoRbQIOKgmhj_0h3S8wLP8brNAaK9W3s63NGujMfhi5FOj8F4XCnPzOoW6PvRd6a8z7wlUyk6jXlNpduqEHVLtgB2sfFMycziaDf_Q4vY8mEoRdW0G6LL374SoRPZ1tj3_gi0eokn3mpiW2s4_YlhVZOjaU-dHL6quPY1DYx_XdsA0wLxd51GKsahkqtzsG1Anl5Y2WN3sMk5Qb2TzBRDYol-cftwSYqiWViNaZX5V1LWVzu73hmWn0hSK7rwZuP5FlNdCS1UzZD7-x7G34wMDbTK5E4Vn0IykwJK0v-YLqMAkwR9KnBby088ivt671C6hXxbpyKkubQGL0SIRAv5oJ_1G5wFtcISr9X0QzVnMC4w_r98MfyfuIrHqGI5IlueLn1uoKGCWG6azXrY5Uf_hMDYIl0FkJWeiNC7fIP5sxVns8ScaUAUVEUmobYXU3FeVfDWExptvfB318tw2Ff_PsprubcU0AibwAd4BXt7gPeFNWD120tVhDiwzttp8oeVBE1dNuGmQz8VEiK3bw6gDx9_j2-d8DKr9i0sI3jjPau16vlg7HIoAPYD4bpr6tlCM7M0W6iD0DITIqZB6geTIHiqtJ3rRkIMw9VSPH7-zv0fkEHTF_YfDIAgxgFa6-tg_S5R0yjVPgas1flAUzbHR3SHoxWVaXxjfWS3QKtSiy5SVHlQ2LyKNPGBj05ZmcbbuYAFKoDUXB9y",
+              "type": "direct_video"
+            },
+            {
               "server": "pixeldrain",
               "name": "PixelDrain HD",
               "provider": "GDFlix",
@@ -39,6 +46,13 @@
         }
       },
       "streams": [
+        {
+          "server": "instadl_10gbps",
+          "name": "Instant DL 10Gbps",
+          "provider": "GDFlix",
+          "url": "https://video-downloads.googleusercontent.com/ADGPM2nxr6ZGhW_T0o-TXCjD6DEYmqeW8qi9iuFc_6RP-0Sj_yuob7IVcX1SM5fA8rdnuw6lJEeJZ8NMK8wdTMMwuu7DRzRR7CD05COyHg2_FS2E6N_rt8xpdNBjaO_LYYbjeH0_YxhY7hAv0iqjf321_NychEs49oBhZHpWctcmwpvVEHdriwuF1xn5klSSRzj7lcmMAqkVnGtgCXTJ2qSHYNlW7x_2L4hIlYvPaHV6cSSzHuLAiFGovVN-YyXoNiFWjXfylwm_f-OSUapR-unZErsC1XsFm_U3b34AozKEf_APJtE-GHxqZbrTKH_OM8RHPUZGA34BUUIajrHMVkKZNJlbzai_Ellu_0mvWmczevO3I5Kmj23srX4ona4pNL3wwnTlScYUSk5wSlgSYYxnvKy2fx9wX3UzLiCZ_XilE3zBtA9b4kLC7vQ7fPOeBe0xT8fVJtXsnHiWUA5om-cunH79F_53XrK5_RaqlFPX40VlcH3VJKVEdb2s2QVAQ4S9rm1QQ8y-tjctM9eMAVggL6dkYJumXTq-UNR_0jG0pltQBrwdasSXxT6axC3qoRbQIOKgmhj_0h3S8wLP8brNAaK9W3s63NGujMfhi5FOj8F4XCnPzOoW6PvRd6a8z7wlUyk6jXlNpduqEHVLtgB2sfFMycziaDf_Q4vY8mEoRdW0G6LL374SoRPZ1tj3_gi0eokn3mpiW2s4_YlhVZOjaU-dHL6quPY1DYx_XdsA0wLxd51GKsahkqtzsG1Anl5Y2WN3sMk5Qb2TzBRDYol-cftwSYqiWViNaZX5V1LWVzu73hmWn0hSK7rwZuP5FlNdCS1UzZD7-x7G34wMDbTK5E4Vn0IykwJK0v-YLqMAkwR9KnBby088ivt671C6hXxbpyKkubQGL0SIRAv5oJ_1G5wFtcISr9X0QzVnMC4w_r98MfyfuIrHqGI5IlueLn1uoKGCWG6azXrY5Uf_hMDYIl0FkJWeiNC7fIP5sxVns8ScaUAUVEUmobYXU3FeVfDWExptvfB318tw2Ff_PsprubcU0AibwAd4BXt7gPeFNWD120tVhDiwzttp8oeVBE1dNuGmQz8VEiK3bw6gDx9_j2-d8DKr9i0sI3jjPau16vlg7HIoAPYD4bpr6tlCM7M0W6iD0DITIqZB6geTIHiqtJ3rRkIMw9VSPH7-zv0fkEHTF_YfDIAgxgFa6-tg_S5R0yjVPgas1flAUzbHR3SHoxWVaXxjfWS3QKtSiy5SVHlQ2LyKNPGBj05ZmcbbuYAFKoDUXB9y",
+          "type": "direct_video"
+        },
         {
           "server": "pixeldrain",
           "name": "PixelDrain HD",
@@ -181,6 +195,13 @@
           "GDFlix-stream": "1o5trV9uD0o2kOd",
           "streams": [
             {
+              "server": "instadl_10gbps",
+              "name": "Instant DL 10Gbps",
+              "provider": "GDFlix",
+              "url": "https://video-downloads.googleusercontent.com/ADGPM2keIKGGA9EgtDQOSNTIn2v5ZY7sDtw26i-_7dXjyMOPcn_saEX8yZxg03xuxVSjBjZH2kyLXmI7fVa4ZXC_SrKyGTpq6QOs8GL99AbSrJtYe--HkVFzRr72DHpmycjIH_EFoggPGyUdZPjSK2mlzADSBbW3axBj2YgYAqCKbMNM7OErTjKq47BszIHws6pyvAtTpJa98Z9JO2FjOqMjt38y_DLnwfY6BzAul7By9-M6jvwTb7lgy2BKIm3FQ00wg-B03RF5DlIAiY7qP9rW56-KsPxTzgBPlDXtj5Q_Nj3p7iJXobjUCwRxzJgvSN6TtLwrjWbddQlE5uqOatP2ENkQi6Rmqi7zLlMBlWcIzFIwuy82aM6ZalCcCYZqGCMBS7tsH6W3T_xTnM09vps6Ki0JwbV_bHXD-W6QHSKvD77TNEoRdPMxwzG4ESvUNhVdkYM2Yr3xN3sOongf-f7qgrUDhpWDBUB1CZC9eTJLuCmwP-Sg60Xh-PgCDAkxTn7nNWkPd8ViqeiQXkd0B-AGeN_4aET2Sje800qfmF-yQrK7TXirCFGxyWbJkNwboPY-w2u9-n8PYS4lfx6ARsVTI84pbTqH8ax_dMyXuXuPtHq0UheJS34Z6gIjNYyMO-PwlNSnYLtzGQgKnJvB6D4scSm4BpmNeROksc_K13YWQ5_aY0IqSqlSnky6Z61N2HhWWIJu78PLkYL1SlzU9y-gYDm_TsNyfg22EYDMxVkpTrvjdovuEBy3jvP7SRUWV31gZbtP1OdPVygegqXKi_kEzVs1XzZbADzaUeemg1WkDj-ghY1ky7YSChbGawnnWPTENpYBoTFqp13wj3-ptfDL1fJh8NGiSuhNqApES7zFi8RJ_s7EjJN90iEFuaREk4YP0v-0Ak5vFKqVD6u1ZH-KyzCe6YBHuqz_AoVPWhttCZcbi2lmRypupSnWSvOxWQeLE9UPMwXsL-W78Z3W8FAI7kCZ0bV89JimABjbsaMY8Ckg-vhuVXUYCv94VOS4oaH1uBUnyr7WSbQ-GYLvkii9x-m-D1sTqMPqv5cu5Pqg7wRRHkVuHhOrFRrAldnfktMrB8YMxtCO44wmx6XEW28WfkF1Mki7nZLEOOjDGqwUjy5lHx9moDFFh2pD_ZhZ-SroqA-f8FVcwHcCaRxfzgGmI8-FsjKAi4_LWM5jrE1hrSCzOE_Ni8G_UcpwCs8VNI3pCuffFaMktaUFEWGIzozn9Rp__61a2f3kpD-iKUfiOTVaBY9fyX8v7vpJ9lYwvXhAAHD84bvF",
+              "type": "direct_video"
+            },
+            {
               "server": "pixeldrain",
               "name": "PixelDrain HD",
               "provider": "GDFlix",
@@ -191,6 +212,13 @@
         }
       },
       "streams": [
+        {
+          "server": "instadl_10gbps",
+          "name": "Instant DL 10Gbps",
+          "provider": "GDFlix",
+          "url": "https://video-downloads.googleusercontent.com/ADGPM2keIKGGA9EgtDQOSNTIn2v5ZY7sDtw26i-_7dXjyMOPcn_saEX8yZxg03xuxVSjBjZH2kyLXmI7fVa4ZXC_SrKyGTpq6QOs8GL99AbSrJtYe--HkVFzRr72DHpmycjIH_EFoggPGyUdZPjSK2mlzADSBbW3axBj2YgYAqCKbMNM7OErTjKq47BszIHws6pyvAtTpJa98Z9JO2FjOqMjt38y_DLnwfY6BzAul7By9-M6jvwTb7lgy2BKIm3FQ00wg-B03RF5DlIAiY7qP9rW56-KsPxTzgBPlDXtj5Q_Nj3p7iJXobjUCwRxzJgvSN6TtLwrjWbddQlE5uqOatP2ENkQi6Rmqi7zLlMBlWcIzFIwuy82aM6ZalCcCYZqGCMBS7tsH6W3T_xTnM09vps6Ki0JwbV_bHXD-W6QHSKvD77TNEoRdPMxwzG4ESvUNhVdkYM2Yr3xN3sOongf-f7qgrUDhpWDBUB1CZC9eTJLuCmwP-Sg60Xh-PgCDAkxTn7nNWkPd8ViqeiQXkd0B-AGeN_4aET2Sje800qfmF-yQrK7TXirCFGxyWbJkNwboPY-w2u9-n8PYS4lfx6ARsVTI84pbTqH8ax_dMyXuXuPtHq0UheJS34Z6gIjNYyMO-PwlNSnYLtzGQgKnJvB6D4scSm4BpmNeROksc_K13YWQ5_aY0IqSqlSnky6Z61N2HhWWIJu78PLkYL1SlzU9y-gYDm_TsNyfg22EYDMxVkpTrvjdovuEBy3jvP7SRUWV31gZbtP1OdPVygegqXKi_kEzVs1XzZbADzaUeemg1WkDj-ghY1ky7YSChbGawnnWPTENpYBoTFqp13wj3-ptfDL1fJh8NGiSuhNqApES7zFi8RJ_s7EjJN90iEFuaREk4YP0v-0Ak5vFKqVD6u1ZH-KyzCe6YBHuqz_AoVPWhttCZcbi2lmRypupSnWSvOxWQeLE9UPMwXsL-W78Z3W8FAI7kCZ0bV89JimABjbsaMY8Ckg-vhuVXUYCv94VOS4oaH1uBUnyr7WSbQ-GYLvkii9x-m-D1sTqMPqv5cu5Pqg7wRRHkVuHhOrFRrAldnfktMrB8YMxtCO44wmx6XEW28WfkF1Mki7nZLEOOjDGqwUjy5lHx9moDFFh2pD_ZhZ-SroqA-f8FVcwHcCaRxfzgGmI8-FsjKAi4_LWM5jrE1hrSCzOE_Ni8G_UcpwCs8VNI3pCuffFaMktaUFEWGIzozn9Rp__61a2f3kpD-iKUfiOTVaBY9fyX8v7vpJ9lYwvXhAAHD84bvF",
+          "type": "direct_video"
+        },
         {
           "server": "pixeldrain",
           "name": "PixelDrain HD",
@@ -295,6 +323,13 @@
           "GDFlix-stream": "H9HK1uAHsSFL3KP",
           "streams": [
             {
+              "server": "instadl_10gbps",
+              "name": "Instant DL 10Gbps",
+              "provider": "GDFlix",
+              "url": "https://video-downloads.googleusercontent.com/ADGPM2lX-4QNt1lAO1hJKq_FmwO4G7gn4eowNG26TbFA6bBqaAWsDb6I1BW7UxEDW4QkbX7fceDhbOLj9JX4AidKWxCN_fODNCdNMCimJx4Urju0ma4jFv3VZy4_wpfYk4TeHmHWcbd4L9XjdARz4BE_JxS3e5F9wCPBzveLKzhJjYpTZtYsQ2WKKm7sK3IR2eroWWkDD4h56BN_CIsNkab1hB3hUNOsiL7zotfRSUBCSLKeHWXeYsafM69Rw50KHj8STQWdRK3L818sEWISKE3GeJurOm9M9tzBTfjmckLv4lnJYEHO3_Q41X6L4x6BP-qWupJnNwq1tX9buBd-1hXWmY18U1IwDH4xTO3CSwk_7kYZ72f9cdqVpk2LoofvApwRBNcU21HasKLoK_Yf0-TNv6tF3TyDYyXKdUYv96pzcmMqZKLuGGQiNG3HlSCV3F8rfJS5RhP43Lk94jBt97aRvIN0CtJx0f3-qLNiFeZn_E_fMruZAkuMuytjbolTQ6CVxMhsj54U2l14n5HLPEX_f6PhNfsu4Qt3pnjiOZlgt-YqUSg8nfuZp_OKAScGO_DBcJJiCrB3nDBfeuji8X6fYTfISdoII7ybnbBO-ymT9XLDkPbkewzodQOt3ZkcvEt-kQeYSRHYezHaO-WExdHb7jUkAHbvXwdswICAQF0Yk1b4eeyzjB0Ps8G7XcqT6HW7Osuc7XSJ6hmz2Hu3ckenjt8HPaQ1dc6g9pz1cIgnAU68WEDojPrGfW7UPi3Gqg2WPuGx1aZa22q5O2kgEtIytOEHksHIrqtykNRqn0-6ewoLCQaqZq7BG6aX1ge0Pxu5FwLiTz-FBblRRMVdwQhPRmtYb9-Zk3A4VF2rgsTCDMxF6SrTXpFh6b6BfOFIgg47xQCBKg3ANpNJBS5KwT1mAi1ypxOt9wg0dPynLQWmLhKvUiDGxS5kgk_Oq5nkrI0CcyrEbhKLayJOPQ1vpo-b3D5c_B6LTsf48hUfpG64-F5iMdS_4hRMfiqlIlPJvBtpJFdd5FOuo698tb4JF5ygLIUjpjyna6L8d3b6FIpyvjsV_sy3V55uLxJfUJuOqGNhwmXOBewFoOyxihOBykUeRgEZ41VFD4Net30kX85zUqFHb24ZV_jebE5QHYk2XY00u_amDBI5xeIGTQ1c72b9OCTx-jvRmujIjeuQxMmZCQoXg6lBi1qaPyJHsNqp-tvb5yUP16gaDLSvHRnKm4bz04FKWYrn7WfM0KUhGIK2Lf5J6Wz9KdJQvk8_mgUaFS7KoPYshr3u",
+              "type": "direct_video"
+            },
+            {
               "server": "pixeldrain",
               "name": "PixelDrain HD",
               "provider": "GDFlix",
@@ -305,6 +340,13 @@
         }
       },
       "streams": [
+        {
+          "server": "instadl_10gbps",
+          "name": "Instant DL 10Gbps",
+          "provider": "GDFlix",
+          "url": "https://video-downloads.googleusercontent.com/ADGPM2lX-4QNt1lAO1hJKq_FmwO4G7gn4eowNG26TbFA6bBqaAWsDb6I1BW7UxEDW4QkbX7fceDhbOLj9JX4AidKWxCN_fODNCdNMCimJx4Urju0ma4jFv3VZy4_wpfYk4TeHmHWcbd4L9XjdARz4BE_JxS3e5F9wCPBzveLKzhJjYpTZtYsQ2WKKm7sK3IR2eroWWkDD4h56BN_CIsNkab1hB3hUNOsiL7zotfRSUBCSLKeHWXeYsafM69Rw50KHj8STQWdRK3L818sEWISKE3GeJurOm9M9tzBTfjmckLv4lnJYEHO3_Q41X6L4x6BP-qWupJnNwq1tX9buBd-1hXWmY18U1IwDH4xTO3CSwk_7kYZ72f9cdqVpk2LoofvApwRBNcU21HasKLoK_Yf0-TNv6tF3TyDYyXKdUYv96pzcmMqZKLuGGQiNG3HlSCV3F8rfJS5RhP43Lk94jBt97aRvIN0CtJx0f3-qLNiFeZn_E_fMruZAkuMuytjbolTQ6CVxMhsj54U2l14n5HLPEX_f6PhNfsu4Qt3pnjiOZlgt-YqUSg8nfuZp_OKAScGO_DBcJJiCrB3nDBfeuji8X6fYTfISdoII7ybnbBO-ymT9XLDkPbkewzodQOt3ZkcvEt-kQeYSRHYezHaO-WExdHb7jUkAHbvXwdswICAQF0Yk1b4eeyzjB0Ps8G7XcqT6HW7Osuc7XSJ6hmz2Hu3ckenjt8HPaQ1dc6g9pz1cIgnAU68WEDojPrGfW7UPi3Gqg2WPuGx1aZa22q5O2kgEtIytOEHksHIrqtykNRqn0-6ewoLCQaqZq7BG6aX1ge0Pxu5FwLiTz-FBblRRMVdwQhPRmtYb9-Zk3A4VF2rgsTCDMxF6SrTXpFh6b6BfOFIgg47xQCBKg3ANpNJBS5KwT1mAi1ypxOt9wg0dPynLQWmLhKvUiDGxS5kgk_Oq5nkrI0CcyrEbhKLayJOPQ1vpo-b3D5c_B6LTsf48hUfpG64-F5iMdS_4hRMfiqlIlPJvBtpJFdd5FOuo698tb4JF5ygLIUjpjyna6L8d3b6FIpyvjsV_sy3V55uLxJfUJuOqGNhwmXOBewFoOyxihOBykUeRgEZ41VFD4Net30kX85zUqFHb24ZV_jebE5QHYk2XY00u_amDBI5xeIGTQ1c72b9OCTx-jvRmujIjeuQxMmZCQoXg6lBi1qaPyJHsNqp-tvb5yUP16gaDLSvHRnKm4bz04FKWYrn7WfM0KUhGIK2Lf5J6Wz9KdJQvk8_mgUaFS7KoPYshr3u",
+          "type": "direct_video"
+        },
         {
           "server": "pixeldrain",
           "name": "PixelDrain HD",
@@ -317,5 +359,5 @@
       "GDFlix-stream": "H9HK1uAHsSFL3KP"
     }
   ],
-  "last_scraped_cycle": "2026-12-17"
+  "last_scraped_cycle": "2026-12-18"
 }
