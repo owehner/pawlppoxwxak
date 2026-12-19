@@ -12,6 +12,38 @@
   },
   "episodes": [
     {
+      "id": "kapil-s05-e13",
+      "title": "The Great Indian Kapil Show Episode 13",
+      "season": 5,
+      "episode": 13,
+      "date": "2026",
+      "duration": "1h 5m",
+      "description": "Watch Kapil Sharma and celebrity guests bring joy and laughter in Episode 13.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/tTnNTHThvJGwwoCIyeDyIbn9ze9.jpg",
+      "qualities": {
+        "1080p": {
+          "label": "1080p FHD",
+          "size": "1.31 GB",
+          "HubCloud-stream": "qlfo8haer8omrrr",
+          "GDFlix-stream": "rmdXvsMnQEuTl3e"
+        },
+        "720p": {
+          "label": "720p HD",
+          "size": "580 MB",
+          "HubCloud-stream": "u3kuwbshb14bwbv",
+          "GDFlix-stream": "OrHqBKK81ub4MXd"
+        },
+        "480p": {
+          "label": "480p SD",
+          "size": "240 MB",
+          "HubCloud-stream": "0943l0x2buhj1n2",
+          "GDFlix-stream": "ndYt4Z5r5OtLyEZ"
+        }
+      },
+      "HubCloud-stream": "qlfo8haer8omrrr",
+      "GDFlix-stream": "rmdXvsMnQEuTl3e"
+    },
+    {
       "id": "kapil-s05-e12",
       "title": "The Great Indian Kapil Show Episode 12",
       "season": 5,
