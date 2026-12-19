@@ -11,13 +11,13 @@
   "episodes": [
     {
       "id": "bb-s20-e105",
-      "title": "Bigg Boss Season 20 Episode 105",
+      "title": "BBHin Day 104: One Day to Go!",
       "season": 20,
       "episode": 105,
       "date": "19 Dec 2026",
-      "duration": "1h 30m",
-      "description": "Catch all the uncut drama, nominations, and weekend action of Bigg Boss Season 20 Episode 105.",
-      "thumbnail": "https://resizer-acm.eco.astro.com.my/tr:w-1920,q:75,f-webp/https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000381X990934.jpg",
+      "duration": "1h 14m",
+      "description": "Emotional rewinds continue as Gullu, Arishfa, and Yung reflect on their journeys. With the grand finale just a day away, get ready to root for your favourite contestant!",
+      "thumbnail": "https://img10.hotstar.com/image/upload/f_auto,w_720,q_75/sources/r1/cms/prod/7947/1797689307947-h",
       "qualities": {
         "1080p": {
           "label": "1080p FHD",
@@ -40,17 +40,17 @@
       },
       "HubCloud-stream": "kfnafhgdn8qohie",
       "GDFlix-stream": "vlZuaf5fOJy7r2R",
-      "hotstar_id": ""
+      "hotstar_id": "1271702404"
     },
     {
       "id": "bb-s20-e104",
-      "title": "Bigg Boss Season 20 Episode 104",
+      "title": "BBHin Day 103: Time to Rewind Ft. Safarnama",
       "season": 20,
       "episode": 104,
       "date": "18 Dec 2026",
-      "duration": "1h 30m",
-      "description": "Catch all the uncut drama, nominations, and weekend action of Bigg Boss Season 20 Episode 104.",
-      "thumbnail": "https://resizer-acm.eco.astro.com.my/tr:w-1920,q:75,f-webp/https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000381X990934.jpg",
+      "duration": "1h 9m",
+      "description": "At the peak of their BB journey, the Gharwaales get a chance to rewind and reflect as Bigg Boss presents a wholesome recap of the season—and emotions come rolling!",
+      "thumbnail": "https://img10.hotstar.com/image/upload/f_auto,w_720,q_75/sources/r1/cms/prod/5629/1797603625629-h",
       "qualities": {
         "1080p": {
           "label": "1080p FHD",
@@ -73,7 +73,7 @@
       },
       "HubCloud-stream": "3lyi2faia3tl4tt",
       "GDFlix-stream": "4DApUNuM7aORhsJ",
-      "hotstar_id": ""
+      "hotstar_id": "1271702403"
     },
     {
       "id": "bb-s20-e103",
@@ -3474,5 +3474,6 @@
       "GDFlix-stream": "XDbwhxWGkCO79Ff",
       "hotstar_id": "1271696661"
     }
-  ]
+  ],
+  "last_scraped_cycle": "2026-12-19"
 }
