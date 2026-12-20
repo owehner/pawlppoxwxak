@@ -22,24 +22,24 @@
         "1080p": {
           "label": "1080p FHD",
           "size": "909 MB",
-          "HubCloud-stream": "kfnafhgdn8qohie",
-          "GDFlix-stream": "vlZuaf5fOJy7r2R"
+          "HubCloud-stream": "baald7lvk2vfaab",
+          "GDFlix-stream": "vmqv2VQRs9w1MpE"
         },
         "720p": {
           "label": "720p HD",
           "size": "398 MB",
-          "HubCloud-stream": "pnuhoxw7wwpwr30",
-          "GDFlix-stream": "wZGa2BEUAsb9LEP"
+          "HubCloud-stream": "46dtas14sqtu1kd",
+          "GDFlix-stream": "BDUiWWo2tzE6ShA"
         },
         "480p": {
           "label": "480p SD",
           "size": "186 MB",
-          "HubCloud-stream": "hrmet11inyrliyu",
-          "GDFlix-stream": "eeYBP3ntEKD0sqW"
+          "HubCloud-stream": "vfiliguagfgf3f8",
+          "GDFlix-stream": "DFtCGgowgQJtpYi"
         }
       },
-      "HubCloud-stream": "kfnafhgdn8qohie",
-      "GDFlix-stream": "vlZuaf5fOJy7r2R",
+      "HubCloud-stream": "baald7lvk2vfaab",
+      "GDFlix-stream": "vmqv2VQRs9w1MpE",
       "hotstar_id": "1271702404"
     },
     {
@@ -55,24 +55,24 @@
         "1080p": {
           "label": "1080p FHD",
           "size": "909 MB",
-          "HubCloud-stream": "3lyi2faia3tl4tt",
-          "GDFlix-stream": "4DApUNuM7aORhsJ"
+          "HubCloud-stream": "qmaezdebgo7mnmz",
+          "GDFlix-stream": "qba1DTgNxEWZgzG"
         },
         "720p": {
           "label": "720p HD",
           "size": "398 MB",
-          "HubCloud-stream": "nxo22pqxmdq9kj8",
-          "GDFlix-stream": "4sIwdpquk5rwt6Y"
+          "HubCloud-stream": "rr2n3n34n44rnnn",
+          "GDFlix-stream": "rEhPH0Y68W0x6PZ"
         },
         "480p": {
           "label": "480p SD",
           "size": "186 MB",
-          "HubCloud-stream": "zruidkk7e8bbkkz",
-          "GDFlix-stream": "8jhYQX4RWJojdxq"
+          "HubCloud-stream": "f0wzcawciw0uj1i",
+          "GDFlix-stream": "an0DIHUhRbanNtU"
         }
       },
-      "HubCloud-stream": "3lyi2faia3tl4tt",
-      "GDFlix-stream": "4DApUNuM7aORhsJ",
+      "HubCloud-stream": "qmaezdebgo7mnmz",
+      "GDFlix-stream": "qba1DTgNxEWZgzG",
       "hotstar_id": "1271702403"
     },
     {
@@ -3475,5 +3475,5 @@
       "hotstar_id": "1271696661"
     }
   ],
-  "last_scraped_cycle": "2026-12-19"
+  "last_scraped_cycle": "2026-12-20"
 }
