@@ -10,6 +10,39 @@
   },
   "episodes": [
     {
+      "id": "bb-s20-e106",
+      "title": "Bigg Boss Season 20 Episode 106",
+      "season": 20,
+      "episode": 106,
+      "date": "21 Dec 2026",
+      "duration": "1h 30m",
+      "description": "Catch all the uncut drama, nominations, and weekend action of Bigg Boss Season 20 Episode 106.",
+      "thumbnail": "https://resizer-acm.eco.astro.com.my/tr:w-1920,q:75,f-webp/https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000381X990934.jpg",
+      "qualities": {
+        "1080p": {
+          "label": "1080p FHD",
+          "size": "909 MB",
+          "HubCloud-stream": "1uuku75bwgjebfg",
+          "GDFlix-stream": "JzmF40lI94kvNam"
+        },
+        "720p": {
+          "label": "720p HD",
+          "size": "398 MB",
+          "HubCloud-stream": "ht1bv1no1nm4s5v",
+          "GDFlix-stream": "aFBHz8lF0i45qWx"
+        },
+        "480p": {
+          "label": "480p SD",
+          "size": "186 MB",
+          "HubCloud-stream": "vynilrsjmn1itoz",
+          "GDFlix-stream": "Fwrh7r8srmIv0mD"
+        }
+      },
+      "HubCloud-stream": "1uuku75bwgjebfg",
+      "GDFlix-stream": "JzmF40lI94kvNam",
+      "hotstar_id": ""
+    },
+    {
       "id": "bb-s20-e105",
       "title": "BBHin Day 104: One Day to Go!",
       "season": 20,
@@ -22,24 +55,24 @@
         "1080p": {
           "label": "1080p FHD",
           "size": "909 MB",
-          "HubCloud-stream": "baald7lvk2vfaab",
-          "GDFlix-stream": "vmqv2VQRs9w1MpE"
+          "HubCloud-stream": "kfnafhgdn8qohie",
+          "GDFlix-stream": "vlZuaf5fOJy7r2R"
         },
         "720p": {
           "label": "720p HD",
           "size": "398 MB",
-          "HubCloud-stream": "46dtas14sqtu1kd",
-          "GDFlix-stream": "BDUiWWo2tzE6ShA"
+          "HubCloud-stream": "pnuhoxw7wwpwr30",
+          "GDFlix-stream": "wZGa2BEUAsb9LEP"
         },
         "480p": {
           "label": "480p SD",
           "size": "186 MB",
-          "HubCloud-stream": "vfiliguagfgf3f8",
-          "GDFlix-stream": "DFtCGgowgQJtpYi"
+          "HubCloud-stream": "hrmet11inyrliyu",
+          "GDFlix-stream": "eeYBP3ntEKD0sqW"
         }
       },
-      "HubCloud-stream": "baald7lvk2vfaab",
-      "GDFlix-stream": "vmqv2VQRs9w1MpE",
+      "HubCloud-stream": "kfnafhgdn8qohie",
+      "GDFlix-stream": "vlZuaf5fOJy7r2R",
       "hotstar_id": "1271702404"
     },
     {
@@ -3474,6 +3507,5 @@
       "GDFlix-stream": "XDbwhxWGkCO79Ff",
       "hotstar_id": "1271696661"
     }
-  ],
-  "last_scraped_cycle": "2026-12-20"
+  ]
 }
