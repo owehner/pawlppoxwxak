@@ -226,6 +226,12 @@ def run_pipeline():
     except Exception as e:
         print(f"    [!] PlayDesi fallback error: {e}")
 
+    for ep_num, old_ep in existing_eps.items():
+        if ep_num not in scraped_data:
+            old_streams = old_ep.get("streams") or []
+            if old_streams:
+                scraped_data[ep_num] = {"playdesi": old_streams[0]}
+
     if not scraped_data:
         print("[!] No episodes found. Exiting.")
         return False
