@@ -29,7 +29,7 @@
               "server": "vidmoly",
               "name": "PlayDesi HD",
               "provider": "PlayDesi",
-              "url": "https://prx-de-w-3.vmptp.online/hls2/01/03178/2qvoihf1x5ec_,n,l,.urlset/master.m3u8?t=o5H_4CCQ-E4wsTpLogJDLPpLrLPIs6t7L73iGntqN7k=&s=1798064255&e=43200&v=&srv=s-box-t-14&i=0.4&sp=0&asn=0",
+              "url": "https://prx-de-w-3.vmptp.online/hls2/01/03178/2qvoihf1x5ec_,n,l,.urlset/master.m3u8?t=1pHp0Wp0HthiyOfAdXcEsCSUaQxCPSMwtFj0V2ZKTHE=&s=1798065390&e=43200&v=&srv=s-box-t-14&i=0.4&sp=0&asn=8075",
               "type": "hls"
             }
           ]
@@ -60,7 +60,7 @@
           "server": "vidmoly",
           "name": "PlayDesi HD",
           "provider": "PlayDesi",
-          "url": "https://prx-de-w-3.vmptp.online/hls2/01/03178/2qvoihf1x5ec_,n,l,.urlset/master.m3u8?t=o5H_4CCQ-E4wsTpLogJDLPpLrLPIs6t7L73iGntqN7k=&s=1798064255&e=43200&v=&srv=s-box-t-14&i=0.4&sp=0&asn=0",
+          "url": "https://prx-de-w-3.vmptp.online/hls2/01/03178/2qvoihf1x5ec_,n,l,.urlset/master.m3u8?t=1pHp0Wp0HthiyOfAdXcEsCSUaQxCPSMwtFj0V2ZKTHE=&s=1798065390&e=43200&v=&srv=s-box-t-14&i=0.4&sp=0&asn=8075",
           "type": "hls"
         }
       ],
@@ -388,5 +388,5 @@
       "GDFlix-stream": null
     }
   ],
-  "last_scraped_cycle": "2026-12-24"
+  "last_scraped_cycle": "2026-12-23"
 }
