@@ -12,6 +12,7 @@ import json
 import urllib.request
 import subprocess
 from datetime import datetime
+from pipeline_panchayat import resolve_gdflix_streams
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 if os.path.exists(os.path.join(BASE_DIR, "public")):
@@ -108,6 +109,18 @@ def fetch_url(url, timeout=12):
     req = urllib.request.Request(url, headers=HEADERS)
     with urllib.request.urlopen(req, timeout=timeout) as resp:
         return resp.read().decode("utf-8", errors="ignore")
+
+KOFFEE_GDFLIX_OVERRIDES = {
+    11: {
+        "1080p": [
+            {"id": "cRpdQZPNZeUOguw", "size": "1.23 GB", "tag": "ADDYRIPS"},
+            {"id": "iWOfYH508n4GW60", "size": "1.2 GB", "tag": "Movies4u"}
+        ],
+        "480p": [
+            {"id": "E8a9ZYfjorwd49X", "size": "352 MB", "tag": "ADDYRIPS"}
+        ]
+    }
+}
 
 PLAYDESI_SHOW_URL = "https://playdesi.com.pk/tvshows/koffee-with-karan/"
 PLAYDESI_EPISODE_URL = "https://playdesi.com.pk/episodes/koffee-with-karan-season-9-episode-{}/"
@@ -298,6 +311,29 @@ def run_pipeline():
             }
             ep_obj["HubCloud-stream"] = q1080.get("hubcloud") or q720.get("hubcloud") or q480.get("hubcloud")
             ep_obj["GDFlix-stream"] = q1080.get("gdflix") or q720.get("gdflix") or q480.get("gdflix")
+
+        override = KOFFEE_GDFLIX_OVERRIDES.get(ep_num)
+        if override:
+            for q, entries in override.items():
+                q_streams = []
+                q_size = ""
+                for entry in entries:
+                    resolved = resolve_gdflix_streams(entry["id"])
+                    for s in resolved:
+                        if entry.get("tag"):
+                            s["name"] = f"{s['name']} ({entry['tag']})"
+                        q_streams.append(s)
+                    if resolved and entry.get("size"):
+                        q_size = q_size or entry["size"]
+                if q_streams:
+                    label = {"1080p": "1080p FHD", "720p": "720p HD", "480p": "480p SD"}.get(q, q)
+                    ep_obj["qualities"][q] = {
+                        "label": label,
+                        "size": q_size,
+                        "streams": q_streams
+                    }
+                    if not ep_obj.get("streams"):
+                        ep_obj["streams"] = q_streams
         episodes_list.append(ep_obj)
 
     show_data = {
