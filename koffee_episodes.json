@@ -12,6 +12,42 @@
   },
   "episodes": [
     {
+      "id": "koffee-s09-e11",
+      "title": "Farah Khan, Samay Raina & Tanmay Bhat",
+      "season": 9,
+      "episode": 11,
+      "date": "23 Dec 2026",
+      "duration": "59m",
+      "description": "Filter Koffee? Not tonight! Farah Khan, Samay Raina and Tanmay Bhat bring roasts, rib-tickling games and cheeky quips, as special guest Malaika Arora judges the Rapid Fire.",
+      "thumbnail": "https://i1747.imgvm.com/i/01/03178/2qvoihf1x5ec.jpg",
+      "qualities": {
+        "720p": {
+          "label": "720p HD",
+          "size": "",
+          "streams": [
+            {
+              "server": "vidmoly",
+              "name": "PlayDesi HD",
+              "provider": "PlayDesi",
+              "url": "https://prx-de-w-3.vmptp.online/hls2/01/03178/2qvoihf1x5ec_,n,l,.urlset/master.m3u8?t=1kDpS9_SpNMxerIYNLcJABEVlOM0wQzy0veDmJPYNIY=&s=1798061776&e=43200&v=&srv=s-box-t-14&i=0.4&sp=0&asn=0",
+              "type": "hls"
+            }
+          ]
+        }
+      },
+      "streams": [
+        {
+          "server": "vidmoly",
+          "name": "PlayDesi HD",
+          "provider": "PlayDesi",
+          "url": "https://prx-de-w-3.vmptp.online/hls2/01/03178/2qvoihf1x5ec_,n,l,.urlset/master.m3u8?t=1kDpS9_SpNMxerIYNLcJABEVlOM0wQzy0veDmJPYNIY=&s=1798061776&e=43200&v=&srv=s-box-t-14&i=0.4&sp=0&asn=0",
+          "type": "hls"
+        }
+      ],
+      "HubCloud-stream": null,
+      "GDFlix-stream": null
+    },
+    {
       "id": "koffee-s09-e10",
       "title": "Koffee with Karan Season 9 Episode 10",
       "season": 9,
@@ -332,5 +368,5 @@
       "GDFlix-stream": null
     }
   ],
-  "last_scraped_cycle": "2026-12-23"
+  "last_scraped_cycle": "2026-12-24"
 }
