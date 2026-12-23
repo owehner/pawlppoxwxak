@@ -87,6 +87,13 @@ KOFFEE_EPISODE_METADATA = {
         "thumbnail": "https://image.tmdb.org/t/p/original/ixcV23O00ydw6wfCNx1dwYmTRQ3.jpg",
         "date": "02 Dec 2026",
         "duration": "Upcoming"
+    },
+    11: {
+        "title": "Farah Khan, Samay Raina & Tanmay Bhat",
+        "description": "Filter Koffee? Not tonight! Farah Khan, Samay Raina and Tanmay Bhat bring roasts, rib-tickling games and cheeky quips, as special guest Malaika Arora judges the Rapid Fire.",
+        "thumbnail": "https://i1747.imgvm.com/i/01/03178/2qvoihf1x5ec.jpg",
+        "date": "23 Dec 2026",
+        "duration": "59m"
     }
 }
 
@@ -101,6 +108,61 @@ def fetch_url(url, timeout=12):
     req = urllib.request.Request(url, headers=HEADERS)
     with urllib.request.urlopen(req, timeout=timeout) as resp:
         return resp.read().decode("utf-8", errors="ignore")
+
+PLAYDESI_SHOW_URL = "https://playdesi.com.pk/tvshows/koffee-with-karan/"
+PLAYDESI_EPISODE_URL = "https://playdesi.com.pk/episodes/koffee-with-karan-season-9-episode-{}/"
+PLAYDESI_AJAX_URL = "https://playdesi.com.pk/wp-admin/admin-ajax.php"
+
+def fetch_curl(url, extra_args=None, timeout=20, tries=3):
+    for _ in range(tries):
+        cmd = ["curl", "-s", "-L", "--max-time", str(timeout), "-H", f"User-Agent: {HEADERS['User-Agent']}"]
+        if extra_args:
+            cmd += extra_args
+        cmd.append(url)
+        try:
+            p = subprocess.run(cmd, capture_output=True, text=True, timeout=timeout + 5)
+            if p.stdout and p.stdout.strip():
+                return p.stdout
+        except Exception:
+            pass
+    return ""
+
+def resolve_playdesi_stream(ep_num):
+    page_url = PLAYDESI_EPISODE_URL.format(ep_num)
+    html = fetch_curl(page_url)
+    m = re.search(r"data-post=['\"](\d+)['\"]\s+data-nume=['\"](\d+)['\"]", html)
+    if not m:
+        return None
+    post, nume = m.groups()
+    ajax = fetch_curl(PLAYDESI_AJAX_URL, [
+        "-e", page_url,
+        "-X", "POST",
+        "--data", f"action=doo_player_ajax&post={post}&nume={nume}&type=tv",
+    ])
+    try:
+        embed_url = json.loads(ajax).get("embed_url")
+    except Exception:
+        return None
+    if not embed_url:
+        return None
+    m3u8 = embed_url if ".m3u8" in embed_url else None
+    if not m3u8:
+        embed_html = fetch_curl(embed_url, ["-e", "https://playdesi.com.pk/"])
+        mm = re.search(r"file:\s*['\"]([^'\"]+?\.m3u8[^'\"]*)['\"]", embed_html)
+        if not mm:
+            return None
+        m3u8 = mm.group(1)
+    return {
+        "server": "vidmoly",
+        "name": "PlayDesi HD",
+        "provider": "PlayDesi",
+        "url": m3u8,
+        "type": "hls"
+    }
+
+def discover_playdesi_episodes():
+    html = fetch_curl(PLAYDESI_SHOW_URL)
+    return sorted({int(n) for n in re.findall(r"koffee-with-karan-season-9-episode-(\d+)", html)})
 
 def scrape_archive(archive_url):
     html = fetch_url(archive_url)
@@ -140,6 +202,30 @@ def run_pipeline():
         except Exception as e:
             print(f"    [!] Error scraping {q}: {e}")
 
+    existing_eps = {}
+    try:
+        if os.path.exists(OUTPUT_FILE):
+            with open(OUTPUT_FILE, encoding="utf-8") as f:
+                old_data = json.load(f)
+            existing_eps = {e.get("episode"): e for e in old_data.get("episodes", [])}
+    except Exception:
+        pass
+
+    try:
+        fallback_eps = [n for n in discover_playdesi_episodes() if n not in scraped_data]
+        for ep_num in fallback_eps:
+            print(f"[*] EP {ep_num} missing on MoviesDrive, resolving PlayDesi fallback...")
+            stream = resolve_playdesi_stream(ep_num)
+            if not stream:
+                old_streams = (existing_eps.get(ep_num) or {}).get("streams") or []
+                if old_streams:
+                    stream = old_streams[0]
+            if stream:
+                scraped_data[ep_num] = {"playdesi": stream}
+                print(f"    [+] Resolved PlayDesi stream for EP {ep_num}")
+    except Exception as e:
+        print(f"    [!] PlayDesi fallback error: {e}")
+
     if not scraped_data:
         print("[!] No episodes found. Exiting.")
         return False
@@ -169,8 +255,22 @@ def run_pipeline():
             "date": date_str,
             "duration": duration_str,
             "description": desc,
-            "thumbnail": thumb,
-            "qualities": {
+            "thumbnail": thumb
+        }
+        if q_info.get("playdesi"):
+            stream = q_info["playdesi"]
+            ep_obj["qualities"] = {
+                "720p": {
+                    "label": "720p HD",
+                    "size": "",
+                    "streams": [stream]
+                }
+            }
+            ep_obj["streams"] = [stream]
+            ep_obj["HubCloud-stream"] = None
+            ep_obj["GDFlix-stream"] = None
+        else:
+            ep_obj["qualities"] = {
                 "1080p": {
                     "label": "1080p FHD",
                     "size": "1.2 GB",
@@ -189,10 +289,9 @@ def run_pipeline():
                     "HubCloud-stream": q480.get("hubcloud"),
                     "GDFlix-stream": q480.get("gdflix")
                 }
-            },
-            "HubCloud-stream": q1080.get("hubcloud") or q720.get("hubcloud") or q480.get("hubcloud"),
-            "GDFlix-stream": q1080.get("gdflix") or q720.get("gdflix") or q480.get("gdflix")
-        }
+            }
+            ep_obj["HubCloud-stream"] = q1080.get("hubcloud") or q720.get("hubcloud") or q480.get("hubcloud")
+            ep_obj["GDFlix-stream"] = q1080.get("gdflix") or q720.get("gdflix") or q480.get("gdflix")
         episodes_list.append(ep_obj)
 
     show_data = {
