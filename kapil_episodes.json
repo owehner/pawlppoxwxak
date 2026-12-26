@@ -12,6 +12,38 @@
   },
   "episodes": [
     {
+      "id": "kapil-s05-e14",
+      "title": "The Great Indian Kapil Show Episode 14",
+      "season": 5,
+      "episode": 14,
+      "date": "2026",
+      "duration": "1h 5m",
+      "description": "Watch Kapil Sharma and celebrity guests bring joy and laughter in Episode 14.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/tTnNTHThvJGwwoCIyeDyIbn9ze9.jpg",
+      "qualities": {
+        "1080p": {
+          "label": "1080p FHD",
+          "size": "1.31 GB",
+          "HubCloud-stream": "rigynmgxawy81ra",
+          "GDFlix-stream": "Zy4Z2a7knPSuTbq"
+        },
+        "720p": {
+          "label": "720p HD",
+          "size": "580 MB",
+          "HubCloud-stream": "0vvzceulbuv79ec",
+          "GDFlix-stream": "a7etrTpXNOGx1PS"
+        },
+        "480p": {
+          "label": "480p SD",
+          "size": "240 MB",
+          "HubCloud-stream": null,
+          "GDFlix-stream": null
+        }
+      },
+      "HubCloud-stream": "rigynmgxawy81ra",
+      "GDFlix-stream": "Zy4Z2a7knPSuTbq"
+    },
+    {
       "id": "kapil-s05-e13",
       "title": "The Great Indian Kapil Show Episode 13",
       "season": 5,

@@ -255,10 +255,26 @@
           "size": "961.99 MB",
           "HubCloud-stream": null,
           "GDFlix-stream": "u4ov2nQq8FzYGkI",
-          "streams": []
+          "streams": [
+            {
+              "server": "pixeldrain",
+              "name": "PixelDrain HD",
+              "provider": "GDFlix",
+              "url": "https://pixeldrain.dev/api/file/EtqKmVop",
+              "type": "direct_video"
+            }
+          ]
         }
       },
-      "streams": [],
+      "streams": [
+        {
+          "server": "pixeldrain",
+          "name": "PixelDrain HD",
+          "provider": "GDFlix",
+          "url": "https://pixeldrain.dev/api/file/EtqKmVop",
+          "type": "direct_video"
+        }
+      ],
       "HubCloud-stream": null,
       "GDFlix-stream": "u4ov2nQq8FzYGkI"
     },
@@ -277,10 +293,26 @@
           "size": "1 GB",
           "HubCloud-stream": null,
           "GDFlix-stream": "H9HK1uAHsSFL3KP",
-          "streams": []
+          "streams": [
+            {
+              "server": "pixeldrain",
+              "name": "PixelDrain HD",
+              "provider": "GDFlix",
+              "url": "https://pixeldrain.dev/api/file/aqycuANo",
+              "type": "direct_video"
+            }
+          ]
         }
       },
-      "streams": [],
+      "streams": [
+        {
+          "server": "pixeldrain",
+          "name": "PixelDrain HD",
+          "provider": "GDFlix",
+          "url": "https://pixeldrain.dev/api/file/aqycuANo",
+          "type": "direct_video"
+        }
+      ],
       "HubCloud-stream": null,
       "GDFlix-stream": "H9HK1uAHsSFL3KP"
     }
