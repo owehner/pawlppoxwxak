@@ -29,7 +29,7 @@
               "server": "vidmoly",
               "name": "PlayDesi HD",
               "provider": "PlayDesi",
-              "url": "https://prx-de-w-3.vmptp.online/hls2/01/03178/2qvoihf1x5ec_,n,l,.urlset/master.m3u8?t=QH5zNhIPXNziMjoR5Qiy9RISH7QH4Xm3gEFXp2LmbhY=&s=1798247055&e=43200&v=&srv=s-box-t-14&i=0.4&sp=0&asn=8075",
+              "url": "https://prx-de-w-3.vmptp.online/hls2/01/03178/2qvoihf1x5ec_,n,l,.urlset/master.m3u8?t=PENPlM6UkDl5pqh5NU5TWOMZDqeJIZQcLkB9A6omXLs=&s=1798289200&e=43200&v=&srv=s-box-t-14&i=0.4&sp=0&asn=8075",
               "type": "hls"
             }
           ]
@@ -42,14 +42,14 @@
               "server": "r2_10gbps",
               "name": "10Gbps Cloudflare R2 (ADDYRIPS)",
               "provider": "GDFlix",
-              "url": "https://pub-781d8081f0054831a28063b22713dd5c.r2.dev/5cc755589dbc93082a8a1adede26d830?token=1798241586",
+              "url": "https://pub-781d8081f0054831a28063b22713dd5c.r2.dev/5cc755589dbc93082a8a1adede26d830?token=1798283845",
               "type": "direct_video"
             },
             {
               "server": "r2_10gbps",
               "name": "10Gbps Cloudflare R2 (Movies4u)",
               "provider": "GDFlix",
-              "url": "https://pub-e22f4fe06c3d48a1b1e5403325cb7a94.r2.dev/9cfa94a5e900045d46a6bbdd0b540d56?token=1798241576",
+              "url": "https://pub-e22f4fe06c3d48a1b1e5403325cb7a94.r2.dev/9cfa94a5e900045d46a6bbdd0b540d56?token=1798283276",
               "type": "direct_video"
             }
           ]
@@ -60,7 +60,7 @@
           "server": "vidmoly",
           "name": "PlayDesi HD",
           "provider": "PlayDesi",
-          "url": "https://prx-de-w-3.vmptp.online/hls2/01/03178/2qvoihf1x5ec_,n,l,.urlset/master.m3u8?t=QH5zNhIPXNziMjoR5Qiy9RISH7QH4Xm3gEFXp2LmbhY=&s=1798247055&e=43200&v=&srv=s-box-t-14&i=0.4&sp=0&asn=8075",
+          "url": "https://prx-de-w-3.vmptp.online/hls2/01/03178/2qvoihf1x5ec_,n,l,.urlset/master.m3u8?t=PENPlM6UkDl5pqh5NU5TWOMZDqeJIZQcLkB9A6omXLs=&s=1798289200&e=43200&v=&srv=s-box-t-14&i=0.4&sp=0&asn=8075",
           "type": "hls"
         }
       ],
