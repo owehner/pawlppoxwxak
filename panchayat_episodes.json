@@ -217,26 +217,10 @@
           "size": "1.32 GB",
           "HubCloud-stream": null,
           "GDFlix-stream": "3CO3aZheeEmdcWa",
-          "streams": [
-            {
-              "server": "pixeldrain",
-              "name": "PixelDrain HD",
-              "provider": "GDFlix",
-              "url": "https://pixeldrain.dev/api/file/jf5wKnwj",
-              "type": "direct_video"
-            }
-          ]
+          "streams": []
         }
       },
-      "streams": [
-        {
-          "server": "pixeldrain",
-          "name": "PixelDrain HD",
-          "provider": "GDFlix",
-          "url": "https://pixeldrain.dev/api/file/jf5wKnwj",
-          "type": "direct_video"
-        }
-      ],
+      "streams": [],
       "HubCloud-stream": null,
       "GDFlix-stream": "3CO3aZheeEmdcWa"
     },
