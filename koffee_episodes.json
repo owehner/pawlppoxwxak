@@ -29,21 +29,8 @@
               "server": "vidmoly",
               "name": "PlayDesi HD",
               "provider": "PlayDesi",
-              "url": "https://prx-de-w-3.vmptp.online/hls2/01/03178/2qvoihf1x5ec_,n,l,.urlset/master.m3u8?t=3jQFXs-3UgYgRr2xZiHsHn3tpuE_uGog4rHDGHQuP0k=&s=1798671023&e=43200&v=&srv=s-box-t-14&i=0.4&sp=0&asn=8075",
+              "url": "https://prx-de-w-3.vmptp.online/hls2/01/03178/2qvoihf1x5ec_,n,l,.urlset/master.m3u8?t=nsx8fPYlhY0pdVjJOFNxghTgjLsn7QppjeJwjePGXQ8=&s=1798672667&e=43200&v=&srv=s-box-t-14&i=0.4&sp=0&asn=16509",
               "type": "hls"
-            }
-          ]
-        },
-        "1080p": {
-          "label": "1080p FHD",
-          "size": "1.2 GB",
-          "streams": [
-            {
-              "server": "pixeldrain",
-              "name": "PixelDrain HD (Movies4u)",
-              "provider": "GDFlix",
-              "url": "https://pixeldrain.dev/api/file/AQ5DNUhC",
-              "type": "direct_video"
             }
           ]
         }
@@ -53,7 +40,7 @@
           "server": "vidmoly",
           "name": "PlayDesi HD",
           "provider": "PlayDesi",
-          "url": "https://prx-de-w-3.vmptp.online/hls2/01/03178/2qvoihf1x5ec_,n,l,.urlset/master.m3u8?t=3jQFXs-3UgYgRr2xZiHsHn3tpuE_uGog4rHDGHQuP0k=&s=1798671023&e=43200&v=&srv=s-box-t-14&i=0.4&sp=0&asn=8075",
+          "url": "https://prx-de-w-3.vmptp.online/hls2/01/03178/2qvoihf1x5ec_,n,l,.urlset/master.m3u8?t=nsx8fPYlhY0pdVjJOFNxghTgjLsn7QppjeJwjePGXQ8=&s=1798672667&e=43200&v=&srv=s-box-t-14&i=0.4&sp=0&asn=16509",
           "type": "hls"
         }
       ],
